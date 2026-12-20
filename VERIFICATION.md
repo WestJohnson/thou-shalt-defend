@@ -1,17 +1,21 @@
 # What was tested
 
-These are local build results, not a certification of a live host, a physical phone benchmark or an independent review. See the [reproduction commands](DEVELOPMENT.md) and [model mapping](ASSETS.md). Repeat the checks on the exact bytes you serve. A clean build with the locked JavaScript dependencies reproduced the standalone game, inspector and static export byte for byte.
+These are build results, not a guarantee about any host or a physical phone benchmark. See the [reproduction commands](DEVELOPMENT.md) and [model mapping](ASSETS.md). Repeat the checks on the exact bytes you serve.
 
 ## Reference outputs (SHA-256)
 
 | Output | Digest |
 | --- | --- |
-| Standalone game | `58fd0efc28f6d103297f103c52b41f72cfaf3c64ce9c7c210d6e576727429c16` |
-| Static web index (no fixed origin) | `5008be384e47867931e1e4b13bd14db5ae5b64fefb7f205d80bc65f3d0786ad6` |
+| Standalone game | `abea9ef93a6ce597b0dfeaba12dcad2144e0a899a35a45cf6df9faea954ae571` |
+| Static web index (no fixed origin) | `d46df1552739f01d27938cb41932afabf2057413aa04fc8c981fc4404afed46f` |
 | Campaign ledger | `2b544a41a2a0b2a705f8dd0ea2c6b333f6dc3e9ddb011c753a9b127456581030` |
 | Reliquary inspector | `f5165227f9ec6a2a2c6ec8bcae4da076a0465cdd5dbf41041c1cfd9cbc5c6238` |
 
 The index is not the entire site: serve all 77 files together. Only two models were fetched for the opening screen; the full integrity check exercised all 72 model payloads. The offline HTML embeds those models instead.
+
+## Revision notes
+
+The first public export (`5008be384e`, standalone `58fd0efc28`) was rebuilt from a clean clone. The observations below describe that baseline. A second browser run at 756×413 found that key labels covered about four pixels of the prices. The revision above changes only fine-pointer shortcut styling, the regression test and this document. The new keyboard check failed on that baseline and passed after the change at 756×413, 1152×672 and 1440×900. Compact windows keep the bindings and manual without the overlapping labels. The simulation, mobile controls, model files, inspector and ledger are unchanged.
 
 ## Coverage and limitations
 

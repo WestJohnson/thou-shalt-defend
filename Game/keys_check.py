@@ -142,6 +142,20 @@ def run(pw, browser, name, w, h, touch):
     ])''')
     assert {'Z','F','P'} <= {k for k,_,_ in chips}, chips
     assert all((0 < width < 30 if fine else width == 0) and bg == 'rgba(0, 0, 0, 0)' for _,width,bg in chips), chips
+    if fine:
+        # The prices and the wallet must remain legible in short desktop windows.
+        for width, height in [(756, 413), (1152, 672), (w, h)]:
+            p.set_viewport_size({'width': width, 'height': height})
+            p.wait_for_timeout(180)
+            gaps = p.locator('.rail .card b').evaluate_all('''els=>els.map(el=>{
+                const r=document.createRange();r.selectNodeContents(el);
+                const chip=el.parentElement.querySelector('kbd').getBoundingClientRect();
+                return chip.width ? chip.left-r.getBoundingClientRect().right : null;
+            })''')
+            assert gaps and all(g is None or g >= 1 for g in gaps), (width, gaps)
+            if width == 756:
+                assert p.locator('#orders').evaluate("el=>getComputedStyle(el,'::after').content") == 'none'
+                shot('compact-prices')
     # Board cursor, place, sell, speed, lens, details, volume, pause restart.
     assert p.evaluate('Keys.cursor===14')
     key('ArrowRight')
