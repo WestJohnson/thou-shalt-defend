@@ -1,0 +1,8 @@
+from pathlib import Path as P
+import json,base64,io,struct,gzip,subprocess as sp,zipfile,hashlib
+from PIL import Image,ImageOps,ImageChops,ImageDraw
+sp.run(['./node_modules/.bin/esbuild','desk.js','--bundle','--minify','--outfile=app.js'],check=True)
+records=json.loads(P('audit.json').read_text());hashes=set();items=[]
+for r in records:
+ d=P('models')/r['name'];b=(d/'model.glb').read_bytes();assert b[:4]==b'glTF' and len(b)==struct.unpack_from('<I',b,8)[0];g=json.loads(b[20:20+struct.unpack_from('<I',b,12)[0]]);assert all(n['extras']['sculta']['watertight'] and n['extras']['sculta']['non_manifold_edges']==0 for n in g['nodes']);assert sum(g['accessors'][p['indices']]['count'] for node in g['nodes'] for p in g['meshes'][node['mesh']]['primitives'])==3*r['triangles'],r['name'];r['materials']=len(g['materials']);hashes.add(hashlib.sha256(b).hexdigest());r['file']=base64.b64encode(gzip.compress(b,5)).decode();im=Image.open(d/'preview.png').convert('RGB');a=ImageChops.difference(im,im.crop((0,0,1,im.height)).resize(im.size)).convert('L').point(lambda v:255 if v>18 else 0);ImageDraw.Draw(a).rectangle((0,0,64,37),0);im.putalpha(a);im=im.crop(a.getbbox());im.thumbnail((192,192));out=io.BytesIO();im.save(out,format='WEBP',quality=90);r['thumb']='data:image/webp;base64,'+base64.b64encode(out.getvalue()).decode();items.append(r)
+assert len(hashes)==len(records);license=P('node_modules/three/LICENSE').read_text();html=P('desk.html').read_text().replace('CATALOG_DATA',json.dumps(items)).replace('DESK_BUNDLE','/*'+license+'*/\n'+P('app.js').read_text().replace('</script','<\\/script'));P('Studies.html').write_text(html);print('validated',len(hashes),'distinct files;',len(html),'html bytes')

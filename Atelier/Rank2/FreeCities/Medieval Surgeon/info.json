@@ -1,0 +1,19 @@
+{
+  "name": "Medieval Surgeon",
+  "faction": "Free Cities",
+  "upgrade_title": "Guild Physician",
+  "description": "The surgeon wears a crowned physician's hat with a red-cross badge, carries a glowing lantern staff and an apothecary pack of vials.",
+  "parts_added": [
+    "Upgrade parts on Grip-1",
+    "Upgrade parts on Neck",
+    "Upgrade parts on Spine"
+  ],
+  "triangles": {
+    "orig_mobile": 8456,
+    "rank2_mobile": 9948,
+    "rank2": 26444
+  },
+  "clips": [
+    "Examine"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+ "All-Seeing Wheel": {
+  "Master": {
+   "path": "Rank2/Order/All-Seeing Wheel/Rank2.glb",
+   "sha256": "73df40f99ec4d5603958dde409aca2f7a13822d51469e80af1ad1eba237984a2"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/All-Seeing Wheel/Rank2-mobile.glb",
+   "sha256": "0ba9637cbcd7ccc7506c384900eb4a34569e8889452d6e0ca0fab467b7e92ff9"
+  },
+  "title": "Throne Wheel"
+ },
+ "Biblically Accurate Angel": {
+  "Master": {
+   "path": "Rank2/Order/Biblically Accurate Angel/Rank2.glb",
+   "sha256": "12c894b9e78a7106bbb95bf5d4f81bb841efe097d2caa4d7cfbefa194b5ec819"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Biblically Accurate Angel/Rank2-mobile.glb",
+   "sha256": "0229cca07332477b15b5098ca444842410512c9f7bbc85fceeb46fe407c7c52a"
+  },
+  "title": "Ophanim Ascendant"
+ },
+ "Bog Witch": {
+  "Master": {
+   "path": "Rank2/Grove/Bog Witch/Rank2.glb",
+   "sha256": "7de671b7b1224d217213976760a3ab4398838bf411b5f7fa5944dec0dfdfc3cd"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Bog Witch/Rank2-mobile.glb",
+   "sha256": "fe47f31c881245d48ceae66a57ebd1a2b027cf0393f2a2d1e98247b63485a055"
+  },
+  "title": "Bog Matriarch"
+ },
+ "Brother Bonk": {
+  "Master": {
+   "path": "Rank2/Order/Brother Bonk/Rank2.glb",
+   "sha256": "261c06fbe426ff42f9d9f1faba05033908af20f706da04ebcd23840cfed900b5"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Brother Bonk/Rank2-mobile.glb",
+   "sha256": "21c23e20b1accda4063d7a9aa66052d15762e59787b41a6d2e40532705a860dd"
+  },
+  "title": "Abbot Bonk"
+ },
+ "Catapult": {
+  "Master": {
+   "path": "Rank2/FreeCities/Catapult/Rank2.glb",
+   "sha256": "d1547bf88bbbf094b29117f354ab1838343ec9208cae2d1d9c4f494d1b2bc6aa"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Catapult/Rank2-mobile.glb",
+   "sha256": "cd97478b086deb7afd09b8111e17e4a8aae6340418c68a0e73ea3928d2e0a6a4"
+  },
+  "title": "Bronze Mangonel"
+ },
+ "Cathedral Bell": {
+  "Master": {
+   "path": "Rank2/Order/Cathedral Bell/Rank2.glb",
+   "sha256": "870bdcc814edc62d9d88ed806766bc2979bf2a08a8eab7a9b70a4efc109896e4"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Cathedral Bell/Rank2-mobile.glb",
+   "sha256": "aac0559f1828a60e9efd163f3192dcb69da942bbf2060ee489513de2ac73783b"
+  },
+  "title": "Great Carillon"
+ },
+ "Cinder Seraph": {
+  "Master": {
+   "path": "Rank2/Order/Cinder Seraph/Rank2.glb",
+   "sha256": "9acd47b88e43405ed0619f3b6e65a1c1e7742d904ba87bdb8bc9e11630b22465"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Cinder Seraph/Rank2-mobile.glb",
+   "sha256": "604a1e054483857a635b3e0361eaeb4c81f201bd81e02be704c3da502e79c016"
+  },
+  "title": "Pyre Seraph"
+ },
+ "Collection Plate": {
+  "Master": {
+   "path": "Rank2/Order/Collection Plate/Rank2.glb",
+   "sha256": "7e1c11ff5ace8017160f2f6378cc48fb7ab682aca0679040f40f1e4a18ddcf4a"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Collection Plate/Rank2-mobile.glb",
+   "sha256": "2198664be8e4ee2fc98e16ab39f20979f5b90843979a9a9fe9680dee97c7063c"
+  },
+  "title": "Overflowing Tithe"
+ },
+ "Crossbow": {
+  "Master": {
+   "path": "Rank2/FreeCities/Crossbow/Rank2.glb",
+   "sha256": "8df4e3c1bf73f0a7ce7ffc837260a15035d78a3dce496a1c93a8102935c6979d"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Crossbow/Rank2-mobile.glb",
+   "sha256": "dd2bf923cc3dae1f7565bcae47aabd849620cbe20e0f46475e389c64a6e354d6"
+  },
+  "title": "Repeating Arbalest"
+ },
+ "Field Engineer": {
+  "Master": {
+   "path": "Rank2/FreeCities/Field Engineer/Rank2.glb",
+   "sha256": "711908beccaee20ea81a72e5267c36864ec11a503a607b2e75e178901fe974cc"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Field Engineer/Rank2-mobile.glb",
+   "sha256": "d0c15dde5b73c2fe642ed4997fb9b9b902a2a940a512b7af656322496ac95f21"
+  },
+  "title": "Master Engineer"
+ },
+ "Forest Nymph": {
+  "Master": {
+   "path": "Rank2/Grove/Forest Nymph/Rank2.glb",
+   "sha256": "c0ead86a84e49afec2eedbbea93ba55585803424879612ea8d7c6a0156f31a25"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Forest Nymph/Rank2-mobile.glb",
+   "sha256": "714b2d7e21c907472afd067773e8bab2b441655f961ce6494b4186eef64f0cc0"
+  },
+  "title": "Spring Queen"
+ },
+ "Holy Water Sprinkler": {
+  "Master": {
+   "path": "Rank2/Order/Holy Water Sprinkler/Rank2.glb",
+   "sha256": "8b9d1ff9379da7830e7c8256f174a6bef0016bb9c6b8edee053964bebfaea216"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Holy Water Sprinkler/Rank2-mobile.glb",
+   "sha256": "37f4cc13d5f5306a39823f82f085d8d236b1e8a52e84d814ca40f788013925a3"
+  },
+  "title": "Grand Aspergillum"
+ },
+ "Man with a Clipboard": {
+  "Master": {
+   "path": "Rank2/FreeCities/Man with a Clipboard/Rank2.glb",
+   "sha256": "19999fe136749fbc179e9341e38ffd1354bf7ffb7bb49888cf402573b52e2a5e"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Man with a Clipboard/Rank2-mobile.glb",
+   "sha256": "bb3e5ea564e9aa22da5d07dff51505103a14e8c8c41fea332bc10a2e44011fc0"
+  },
+  "title": "Guildmaster of Accounts"
+ },
+ "Medieval Monk": {
+  "Master": {
+   "path": "Rank2/Order/Medieval Monk/Rank2.glb",
+   "sha256": "8f4eea33a9ec98d60ab505eecc731cba6d45cbaef908aedd94ddfb2493194d44"
+  },
+  "Mobile": {
+   "path": "Rank2/Order/Medieval Monk/Rank2-mobile.glb",
+   "sha256": "0d974f428fb76682676260488fcdb00a3460a603aeb820947c760eee1b3ba7ec"
+  },
+  "title": "Infirmarian Prior"
+ },
+ "Medieval Surgeon": {
+  "Master": {
+   "path": "Rank2/FreeCities/Medieval Surgeon/Rank2.glb",
+   "sha256": "1a1f304200b10c10b2df8c435dbf2028b6a445efb2bf6f99bf1dcbb682bbc911"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Medieval Surgeon/Rank2-mobile.glb",
+   "sha256": "ea6223429db415d29c72af356b750e371dc4e1cd080f1221569daf1373b1d497"
+  },
+  "title": "Guild Physician"
+ },
+ "Mushroom Shaman": {
+  "Master": {
+   "path": "Rank2/Grove/Mushroom Shaman/Rank2.glb",
+   "sha256": "08196823c3294f32e848e33a1da56af4df7642bd52a155fb516668e6729f2094"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Mushroom Shaman/Rank2-mobile.glb",
+   "sha256": "927524c195b24e76419dedbc40976e6c127e31e7f97290811160070c0710ba83"
+  },
+  "title": "Spore Archdruid"
+ },
+ "Possessed Scarecrow": {
+  "Master": {
+   "path": "Rank2/Grove/Possessed Scarecrow/Rank2.glb",
+   "sha256": "99f38778a499484d08d2aaa5f461d23cf8b97eab8c117bf0f3f3f062f748de76"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Possessed Scarecrow/Rank2-mobile.glb",
+   "sha256": "c55c0e5e486bd0bb019ca2dab879ec7afd28e6d5c580565b2bce25bdaa21df6d"
+  },
+  "title": "Hollow Frost King"
+ },
+ "Powder Mortar": {
+  "Master": {
+   "path": "Rank2/FreeCities/Powder Mortar/Rank2.glb",
+   "sha256": "ab5c2b3188b66c14524a54409b4719f33a30f06af35886f8897dc066fe9e0911"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Powder Mortar/Rank2-mobile.glb",
+   "sha256": "83a10ad257ca58a88b049607f9fc9404357ae7b67f9584d861542c5501327d81"
+  },
+  "title": "Great Bombard"
+ },
+ "Runestone": {
+  "Master": {
+   "path": "Rank2/Grove/Runestone/Rank2.glb",
+   "sha256": "c73c0e8c8fcc2f39b3466965ebaf3c5ab8b9c8dc0282d068ca7cac7c5b953466"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Runestone/Rank2-mobile.glb",
+   "sha256": "ce797111fe76c88c4353da071cd3b1d76a25663ffa904eeb106356cfcb0b01b3"
+  },
+  "title": "Elder Menhir"
+ },
+ "Sacred Oak": {
+  "Master": {
+   "path": "Rank2/Grove/Sacred Oak/Rank2.glb",
+   "sha256": "9f1aad6e9057e70a005846d92f1605ab10620624191e97daa16d2de4ab6d477d"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Sacred Oak/Rank2-mobile.glb",
+   "sha256": "981f28443154bae6b980284c9b84a0ca5c1b811b68814272fde74fcfff4f9f60"
+  },
+  "title": "Elder Grove Oak"
+ },
+ "Scientific Instruments": {
+  "Master": {
+   "path": "Rank2/FreeCities/Scientific Instruments/Rank2.glb",
+   "sha256": "81e90df03035d1b1411ded864affb779e8bf45b9b07b74ba4b29e8ca52c41817"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Scientific Instruments/Rank2-mobile.glb",
+   "sha256": "f39434a6e5e285b7f09342d024e0615b3e44694783f82c8f80f5b743422db6d4"
+  },
+  "title": "Grand Orrery Lens"
+ },
+ "Thorn Regent": {
+  "Master": {
+   "path": "Rank2/Grove/Thorn Regent/Rank2.glb",
+   "sha256": "41284e3b4edbe15118c72db5a678da00dcba5eb4d9a4d90a6b3bbf84661ba7ef"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Thorn Regent/Rank2-mobile.glb",
+   "sha256": "9017f6ca05c7fb2827d34de4e3dd963c5978b1174f01fda7ad3a80f203767340"
+  },
+  "title": "Thorn Sovereign"
+ },
+ "Thunder God": {
+  "Master": {
+   "path": "Rank2/Grove/Thunder God/Rank2.glb",
+   "sha256": "fb4c46dd701b86520aad89c9144b065da35c880e1e6b53aa7ed5bc4bb9d4a227"
+  },
+  "Mobile": {
+   "path": "Rank2/Grove/Thunder God/Rank2-mobile.glb",
+   "sha256": "ff9afa96cb8e42883efac7102a203c8f45aa1934042e76d40e32be594b446374"
+  },
+  "title": "Storm Father"
+ },
+ "Trebuchet Launcher": {
+  "Master": {
+   "path": "Rank2/FreeCities/Trebuchet Launcher/Rank2.glb",
+   "sha256": "1447830e87b7560f748aa3244e2c5eb042b2d6aa8ab4ca7562099db886e822c1"
+  },
+  "Mobile": {
+   "path": "Rank2/FreeCities/Trebuchet Launcher/Rank2-mobile.glb",
+   "sha256": "8dabc5d9e3d58b16e8f620eb395f7be6b99aa1703341de9b2b777628b1b10e15"
+  },
+  "title": "Guild Siege Engine"
+ }
+}

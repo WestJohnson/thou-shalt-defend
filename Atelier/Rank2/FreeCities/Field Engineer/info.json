@@ -1,0 +1,19 @@
+{
+  "name": "Field Engineer",
+  "faction": "Free Cities",
+  "upgrade_title": "Master Engineer",
+  "description": "The engineer carries a riveted tower shield, wears brass pauldrons and a lamp-crested helm, with a steam boiler on his back.",
+  "parts_added": [
+    "Upgrade parts on Grip1",
+    "Upgrade parts on Neck",
+    "Upgrade parts on Spine"
+  ],
+  "triangles": {
+    "orig_mobile": 8440,
+    "rank2_mobile": 10768,
+    "rank2": 29364
+  },
+  "clips": [
+    "Check the fit"
+  ]
+}

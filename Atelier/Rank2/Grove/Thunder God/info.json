@@ -1,0 +1,16 @@
+{
+  "name": "Thunder God",
+  "faction": "Grove",
+  "upgrade_title": "Storm Father",
+  "description": "The thunder god under a great winged helm, his hammer bronze-bound and crowned with lightning, stormcloud pauldrons crackling.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 12356,
+    "rank2_mobile": 13452,
+    "rank2": 30460
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

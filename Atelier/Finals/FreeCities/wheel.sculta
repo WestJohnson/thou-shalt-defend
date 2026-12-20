@@ -1,0 +1,1 @@
+wheel = gear(24,module=0.018,h=0.034,bore=0.035) | cut(cyl(0.038,0.08),at=[(0.134*cos(i*pi/4),0.134*sin(i*pi/4),0) for i in range(8)])

@@ -1,0 +1,16 @@
+{
+  "name": "Thorn Regent",
+  "faction": "Grove",
+  "upgrade_title": "Thorn Sovereign",
+  "description": "The regent haloed in an amber ring of thorns, antlers in blossom, thorn pauldrons and a grown root throne-ring.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 16350,
+    "rank2_mobile": 18522,
+    "rank2": 38362
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

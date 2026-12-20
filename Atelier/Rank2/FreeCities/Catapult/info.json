@@ -1,0 +1,18 @@
+{
+  "name": "Catapult",
+  "faction": "Free Cities",
+  "upgrade_title": "Bronze Mangonel",
+  "description": "The catapult is bronze-banded and iron-clad, throws from a spiked bucket and flies two guild banners.",
+  "parts_added": [
+    "Upgrade parts on Root",
+    "Upgrade parts on Throw"
+  ],
+  "triangles": {
+    "orig_mobile": 4348,
+    "rank2_mobile": 6860,
+    "rank2": 22762
+  },
+  "clips": [
+    "Wind and release"
+  ]
+}

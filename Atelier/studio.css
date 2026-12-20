@@ -1,0 +1,156 @@
+#list {
+  flex: 1;
+}
+aside > select {
+  flex: none;
+}
+article {
+  background: radial-gradient(
+    ellipse at 48% 42%,
+    #444653,
+    #242837 51%,
+    #141820 89%
+  );
+}
+#editions button,
+#timeline button {
+  font-size: 12px;
+  padding: 8px 13px;
+}
+button[aria-pressed="true"] {
+  background: #342c25;
+}
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+#timeline {
+  border-block: 1px solid #ffffff14;
+  padding: 8px 5%;
+  background: #10131945;
+}
+#timeline[hidden] {
+  display: none;
+}
+#seek {
+  accent-color: #ffcd78;
+  min-width: 36px;
+  flex: 2;
+  padding: 0;
+}
+#time {
+  font: 11px monospace;
+}
+#clip {
+  font-size: 12px;
+  max-width: 38%;
+}
+#mat,
+#light {
+  width: 100%;
+  margin: 3px 0;
+}
+#labels {
+  position: absolute;
+  top: 5%;
+  left: 4%;
+  right: 4%;
+  font: 11px monospace;
+  letter-spacing: 2px;
+  color: #ffcd78;
+  pointer-events: none;
+}
+#labels span {
+  float: right;
+}
+section {
+  scrollbar-width: thin;
+}
+#pbr {
+  min-height: 32px;
+}
+#stage {
+  min-height: 130px;
+}
+#top {
+  padding-top: 14px;
+}
+#list em {
+  display: block;
+  margin-top: 4px;
+}
+#list b {
+  line-height: 1.22;
+}
+#editions {
+  padding: 8px 2px;
+  gap: 4px;
+}
+#kicker {
+  letter-spacing: 1px;
+}
+#top h1 {
+  font-size: clamp(23px, 2.6vw, 42px);
+}
+@media (max-width: 1050px) {
+  article {
+    min-height: 610px;
+  }
+  main {
+    grid-template-rows: minmax(610px, 77dvh) auto;
+  }
+}
+@media (max-width: 690px) {
+  #editions button {
+    padding: 8px 7px;
+  }
+  #progress {
+    display: none;
+  }
+  #restore {
+    margin-left: auto;
+  }
+  article {
+    height: 84dvh;
+  }
+  #timeline {
+    padding: 5px;
+  }
+  #clip {
+    flex: 0 1 139px;
+    max-width: 42%;
+    padding-inline: 4px;
+  }
+  section {
+    flex-direction: column;
+  }
+  aside {
+    max-height: 560px;
+  }
+  #list {
+    min-height: 258px;
+  }
+  #top h1 {
+    font-size: 24px;
+  }
+}
+
+#labels b {
+  font-weight: inherit;
+}
+/* Rank 2 draft caption: sits under the stage labels, never over the model's feet. */
+#upgrade {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 2%;
+  margin: 0;
+  font: 12px/1.35 system-ui, sans-serif;
+  color: #f3e6cf;
+  text-shadow: 0 1px 2px #000;
+  pointer-events: none;
+}
+#upgrade b {
+  color: #ffcd78;
+  letter-spacing: 0.5px;
+}

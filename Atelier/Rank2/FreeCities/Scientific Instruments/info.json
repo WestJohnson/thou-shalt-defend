@@ -1,0 +1,18 @@
+{
+  "name": "Scientific Instruments",
+  "faction": "Free Cities",
+  "upgrade_title": "Grand Orrery Lens",
+  "description": "The instruments rise on a brass mast with a glowing star crown, an outer gilt meridian and a frost lens array.",
+  "parts_added": [
+    "Upgrade parts on Azimuth",
+    "Upgrade parts on Root"
+  ],
+  "triangles": {
+    "orig_mobile": 2016,
+    "rank2_mobile": 3616,
+    "rank2": 12028
+  },
+  "clips": [
+    "Sweep"
+  ]
+}

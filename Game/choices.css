@@ -1,0 +1,44 @@
+/* Chapter and campaign controls share a brass switch. Keep button hit areas
+   independent of the lettering so thin type still works on a phone. */
+#screen .top.withModes { top: 2.1cqh; gap: clamp(7px,1.45cqw,28px); }
+#screen .withModes h2 { margin-right: auto; font-size: clamp(17px,min(3.45cqw,5.4cqh),36px); white-space: nowrap; }
+#screen .withModes h2 span { font: 500 clamp(12px,2.15cqw,21px) system-ui,sans-serif; }
+.difficulty { display: flex; align-items: center; padding: 0 2px; background: #181327ee; border-radius: 12px; box-shadow: inset 0 0 0 1px #c88d4e, 0 2px 3px #150e25aa; }
+#screen .difficulty > span { margin: 0 10px; font: 500 clamp(12px,1.25cqw,15px) system-ui,sans-serif; color: #edd7b0; }
+#screen .mode { position: relative; min-width: 44px; height: 44px; padding: 0 clamp(8px,1.15cqw,16px); background: transparent; border: 0; border-radius: 10px; box-shadow: none; font: 500 clamp(13px,1.45cqw,16px) system-ui,sans-serif; color: #fff2ce; text-shadow: none; }
+#screen .mode[aria-pressed=true] { background: linear-gradient(#ffe89e,#f8b447); color: #361726; font-weight: 650; box-shadow: inset 0 0 0 2px #542834, inset 0 0 0 3px #fff2b8; }
+#screen .mode:focus-visible { z-index: 1; outline-offset: -3px; }
+@media (hover:hover) { #screen .mode[aria-pressed=false]:hover { background: #493040; } }
+@container (max-width: 760px) { #screen .difficulty > span { display:none; } }
+@container (max-width: 585px) {
+  #screen .mode { padding-inline: 8px; font-size: 12px; }
+  #screen .withModes h2 span { display: none; }
+}
+/* The rail, world, grid, landmarks and both canvases use the exact same
+   height. The inspection strip is below them, never over a legal tile. */
+#book.inBattle {
+  --notes: clamp(44px,7.6cqh,68px);
+  --foot: min(env(safe-area-inset-bottom,0px),3cqh);
+  --band: calc(var(--notes) + var(--foot));
+  --name: clamp(109px,16.8cqw,186px);
+  --progress: clamp(126px,20.5cqw,258px);
+  --details: clamp(77px,11cqw,112px);
+  --note-gap: clamp(6px,1.15cqw,18px);
+  --notes-type: clamp(12px,min(1.84cqw,3.35cqh),16px);
+}
+#book.inBattle > :is(#sky,#screen,#actors,#play) { height: calc(100% - var(--band)); }
+#screen.ready .fieldNotes {
+  display: grid; grid-template-columns: var(--name) minmax(0,1fr) var(--details) var(--progress); align-items: center; gap: var(--note-gap);
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 5; height: var(--band); padding: 0 var(--gutter) var(--foot);
+  color: #fff3d5; text-align: left; text-shadow: none; font: 450 var(--notes-type)/1.2 system-ui,sans-serif;
+}
+#book.inBattle:has(#notification.show) #tip { visibility: hidden; }
+#book.inBattle #notification {
+  left: calc(var(--gutter) + var(--name) + var(--note-gap)); right: calc(var(--gutter) + var(--progress) + var(--details) + 2 * var(--note-gap)); bottom: var(--foot);
+  height: var(--notes); padding: 0; border: none; border-radius: 0; max-width: none; transform: none; transition: none; background: none; box-shadow: none; text-shadow: none;
+  display: flex; align-items: center; white-space: normal; text-align: left; color: #ffeabb; font: 500 var(--notes-type)/1.22 system-ui,sans-serif;
+}
+@container (max-height: 360px) {
+  #book #screen.ready .rail { top: 3px; height: 46px; }
+  #screen #tip, #book.inBattle #notification { font-size: 11.5px; }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bog Witch",
+  "faction": "Grove",
+  "upgrade_title": "Bog Matriarch",
+  "description": "The witch crowned in bone twigs, amber brim candles and swamp lanterns, her staff now cradling a glowing amber eye.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 10394,
+    "rank2_mobile": 12404,
+    "rank2": 28446
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

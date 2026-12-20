@@ -1,0 +1,23 @@
+{
+  "name": "Brother Bonk",
+  "faction": "Order",
+  "upgrade_title": "Abbot Bonk",
+  "description": "Promoted to abbot: a tall mitre, gilded pauldrons, an iron-bound great tome and the abbey's own banner.",
+  "parts_added": [
+    "Abbot's mitre",
+    "Mitre lappets",
+    "Gilded abbot's pauldrons",
+    "Iron-bound great tome",
+    "Abbot's crozier tip on cross hand",
+    "Processional banner"
+  ],
+  "triangles": {
+    "orig_mobile": 5746,
+    "rank2_mobile": 7779,
+    "rank2": 16210
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

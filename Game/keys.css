@@ -1,0 +1,42 @@
+/* Key caps sit in a free corner and never change the button's box. Touch hides them. */
+ kbd.keycap{display:none}
+@media (hover:hover) and (pointer:fine){
+ /* Rail bezels already use ::before/::after for glints, hit slop and diamonds. */
+ #screen .rail :is(.card,.icon,.speed,.launch) > kbd.keycap{display:grid;top:2px;right:2px;left:auto;transform:none;z-index:6}
+ #screen .rail .card > kbd.keycap{top:auto;bottom:2px;right:3px}
+ #screen .rail .launch > kbd.keycap{top:-5px;right:auto;left:50%;transform:translateX(-50%)}
+}
+.keymap{width:100%;max-height:112px;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;text-align:left;font:600 12px/1.35 system-ui,sans-serif;color:#3a2418;background:#fff6d2cc;border:1px solid #c9a06a;border-radius:8px;padding:6px 8px 8px}
+.keymap b{grid-column:1/-1;font:900 13px/1.2 Georgia,serif;color:#521f24}
+.keymap i{font-style:normal;color:#7a3d28}
+.keymap kbd{font:700 10px/1.2 ui-monospace,ui-rounded,monospace;color:#3a2416;background:#fff8dc;border:1px solid #3a2014;border-radius:3px;padding:0 .28em;box-shadow:0 1px 0 #3a2014}
+#modal .panel:has(.keymap){gap:1.4cqh;padding-block:3.2cqh}
+#modal .panel:has(.keymap) .primary{position:sticky;bottom:0;z-index:2}
+/* Tall windows show every binding. Short phones keep a scrolling box so Understood stays put. */
+@media (min-height:640px){
+ .keymap{max-height:none;overflow:visible}
+}
+#screen .grid button.keyCursor{outline:3px solid #e39b2e;outline-offset:-2px;box-shadow:inset 0 0 0 2px #fff6c8,inset 0 0 0 5px #6e3c10;background:#ffe59a55;z-index:2}
+@media (hover:hover) and (pointer:fine){
+ /* Keep decorative and hit-area pseudo-elements intact on buttons with a real chip. */
+ kbd.keycap,.card[data-key]:where(:not(:has(> kbd.keycap)))::before,
+ :is(.icon,.speed,.tool,#orders,.moreInfo,.newsTab,.banner,.library,.launch)[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ #modal :is(.commands,.laneChoices) button[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ #modal :is(.decisions,.soundLine) button:not(.primary)[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ .verdict .row button[data-key]:where(:not(:has(> kbd.keycap)))::after{
+  position:absolute;z-index:5;display:grid;place-items:center;min-width:1.15em;height:14px;padding:0 .28em;pointer-events:none;
+  font:700 10px/1 ui-monospace,ui-rounded,monospace;letter-spacing:0;color:#2a160f;text-shadow:none;
+  background:#fff8dc;border:1px solid #2a160f;border-radius:3px;box-shadow:0 0 0 1px #fff8dc,0 1px 0 #2a160f}
+ kbd.keycap{display:grid;top:1px;left:50%;transform:translateX(-50%)}
+ :is(.icon,.speed,.tool,#orders,.moreInfo,.newsTab,.banner,.library,.launch)[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ #modal :is(.commands,.laneChoices) button[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ #modal :is(.decisions,.soundLine) button:not(.primary)[data-key]:where(:not(:has(> kbd.keycap)))::after,
+ .verdict .row button[data-key]:where(:not(:has(> kbd.keycap)))::after{content:attr(data-key);top:2px;right:3px}
+ /* The live portrait is drawn above the card face. Keep the number on the price strip. */
+ .card[data-key]:where(:not(:has(> kbd.keycap)))::before{content:attr(data-key);top:auto;bottom:1px;left:2px}
+ .card .mount{z-index:1}
+ .banner[data-key]:where(:not(:has(> kbd.keycap)))::after{top:8px;right:8px;height:16px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){
+ .keyCursor{transition:none}
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Campaign ledger • Thou Shalt Defend</title>
+<style>
+body{background:#10222b;color:#f4ebd6;max-width:36rem;margin:auto;padding:1rem;font:1.08rem/1.5 system-ui}h1,a{color:#ffda83}label,textarea{display:block;margin:1rem 0}button,a{padding:.8rem;display:inline-block}button,textarea{background:#fff4dc;color:#1e2930;border:none;border-radius:.35rem;font:inherit}textarea{width:100%;box-sizing:border-box;padding:.7rem;font:1.2rem monospace}output{display:block;margin:1rem 0;color:#87f1bd}
+</style>
+<main><a href="./">← Play Thou Shalt Defend</a><h1>Campaign ledger</h1>
+<p>Close other game tabs first. Saves stay in this browser. If you changed sites or phones, copy your old code here or recreate your stars from memory. Nothing is uploaded.</p>
+<p>One row each for Order, Grove and Free Cities. Enter eight digits per row, from chapter 1 to 8. Use 0 for unfinished, 1–3 for stars earned. For example, 32100000 means you cleared three chapters.</p>
+<label>Star code (copy this to keep a backup)<textarea rows="3" maxlength="600" spellcheck="false" autocomplete="off" id="code"></textarea></label>
+<p>Merge keeps the higher score for each chapter. It can unlock chapters permanently. Settings and unfinished battles are not transferred.</p>
+<button type="button" id="merge">Merge stars</button> <button type="button" id="reset">Show saved code</button>
+<output role="status" id="status"></output></main>
+<script>
+'use strict';
+const key='tsd.holywell.1', code=document.querySelector('#code'), label=document.querySelector('#status');
+function valid(rows) {
+ return Array.isArray(rows) && rows.length===3 && rows.every(r=>Array.isArray(r) && r.length===8 && r.every(n=>[0,1,2,3].includes(n)));
+}
+function readSave(){
+ const data=localStorage.getItem(key);
+ if(data===null)return {stars:Array.from({length:3},()=>Array(8).fill(0)),mute:false,lastSide:null};
+ const save=JSON.parse(data);
+ if(!valid(save?.stars))throw Error('Unrecognized local save');
+ return save;
+}
+function show(save){code.value=save.stars.map(r=>r.join('')).join('\n')}
+function change(merge){
+ try{
+  const save=readSave();
+  if(!merge){show(save);label.textContent='Showing saved stars.';return}
+  const text=code.value.trim();let rows;
+  if(text.startsWith('{')){try{rows=JSON.parse(text).stars}catch{rows=null}}
+  else rows=text.split(/\s+/).map(row=>Array.from(row,Number));
+  if(!valid(rows)){label.textContent='Check your code. No stars changed.';return}
+  save.stars=save.stars.map((row,s)=>row.map((n,i)=>Math.max(n,rows[s][i])));
+  if(save.lastSide==null)save.lastSide=[0,1].find(i=>save.stars[i][0]>0)??null;
+  localStorage.setItem(key,JSON.stringify(save));show(readSave());label.textContent='Stars merged. Open the game to continue.';
+ }catch{label.textContent='Can’t read or save here. Check browser storage and keep a copy of your code.'}
+}
+document.querySelector('#merge').onclick=()=>change(true);document.querySelector('#reset').onclick=()=>change(false);change(false);
+</script></html>

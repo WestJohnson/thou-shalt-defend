@@ -1,0 +1,16 @@
+{
+  "name": "Forest Nymph",
+  "faction": "Grove",
+  "upgrade_title": "Spring Queen",
+  "description": "The nymph in a crown of blossoms with great leaf wings, a blossom garland and an amber healing orb on her staff.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 12404,
+    "rank2_mobile": 14178,
+    "rank2": 30714
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

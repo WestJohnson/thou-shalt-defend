@@ -1,0 +1,162 @@
+/* The field ledger. A small cloth tab, brass rules and legible numbers;
+   the strip's actual footprint and notification anchors live in choices.css. */
+#book .etch{display:block;flex:none;width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#screen.ready .fieldNotes{
+ --brass:#ffcf78;--ivory:#fff2ce;--etch-size:clamp(31px,5.1cqw,50px);
+ background:linear-gradient(90deg,#43233688,transparent 42%,#2f223c55),
+  repeating-linear-gradient(120deg,#fff3cc04 0 1px,transparent 1px 4px),linear-gradient(#35283c,#211a2c 44%,#16162a);
+ box-shadow:inset 0 1px #4e291e,inset 0 2px #efbf70,inset 0 3px #65392e,inset 0 -1px #613d35,0 -2px 4px #1c0b2459;
+ font-variant-numeric:tabular-nums
+}
+#screen .noteTitle{position:relative;display:grid;grid-template-columns:var(--etch-size) 1fr;grid-template-rows:auto auto;align-items:center;column-gap:clamp(5px,.95cqw,14px);height:var(--notes);align-content:center;row-gap:2px}
+#screen .noteTitle::after{content:'';position:absolute;right:1px;inset-block:12%;width:1px;background:linear-gradient(transparent,#ffce7a77 38%,#fabe69aa 62%,transparent)}
+#screen #unitName{color:#ffde95;font:700 clamp(15px,2.17cqw,21px)/1.05 var(--serif);text-shadow:0 1px #130b19}
+#screen #unitJob{color:#efd8bd;font:500 clamp(11px,1.47cqw,14px)/1.1 system-ui,sans-serif;white-space:nowrap}
+.insignia{position:relative;grid-row:1/3;display:grid;place-items:center;color:#ffe59c;align-self:center;isolation:isolate;height:calc(var(--notes) - 5px);margin-top:-1px;filter:drop-shadow(0 2px 1px #0b0a14aa)}
+.insignia::before,.insignia::after{content:'';position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);z-index:-1;background:linear-gradient(128deg,#fff4a1,#b67532 54%,#ffd683)}
+.insignia::after{inset:1px 1.5px 2px;background:linear-gradient(90deg,#14142373,transparent 20% 80%,#1414235c),linear-gradient(#fff5b523,transparent 18%,#1b0c304a),var(--livery);border-top:2px solid #41212780;outline:1px dashed #ffa}
+#screen .insignia .etch{width:63%;height:63%;margin-bottom:12%;filter:drop-shadow(0 1px 1px #140c28)}
+.fieldNotes[data-role=sell] .insignia{--livery:#932e23}
+#screen #tip{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(2px,.56cqh,5px);font:inherit;min-width:0}
+.ledgerEffect{font-weight:550;color:#fff5de}
+.ledgerStats,.dispatch,.dispatch>span,.ledgerStats>span,.waveHead>span:first-child{display:flex;align-items:center;gap:.3em}
+.ledgerStats{font-size:clamp(11px,1.53cqw,14px);gap:clamp(10px,1.65cqw,21px);color:#ebd5b9;white-space:nowrap}
+.ledgerStats .etch,.waveHead .etch{color:var(--brass)}
+#book .ledgerStats .lifeMark{color:#ff9c83;fill:#ab443c}
+#book .ledgerStats .medicMark{color:#95e1bd}
+#book .ledgerStats .timeMark{color:#b1dfe1}
+#screen .fieldNotes .moreInfo{position:relative;gap:5px;isolation:isolate;padding:0;height:44px;width:100%;color:#492025;background:none;border:none;box-shadow:none;text-shadow:0 1px #fff6bd;font:700 clamp(12px,1.82cqw,16px)/1 var(--serif);border-radius:7px}
+#screen .moreInfo::before{position:absolute;content:'';inset:5px 0;z-index:-1;border:1px solid #a56633;border-radius:10px 4px;box-shadow:inset 0 0 0 1px #fff2bd,inset 0 0 0 2px #c18744,0 2px #713820,0 3px #0d0b16;background:linear-gradient(110deg,#f2bc70,#ffebaa 45%,#efb758)}
+#screen .moreInfo .etch{width:1.23em;height:1.23em;stroke-width:2}
+#screen .moreInfo:active{translate:none}#screen .moreInfo:active::before{inset:7px 0 4px;box-shadow:inset 0 1px 4px #804522,0 1px #190e1a}
+#screen .moreInfo:focus-visible{outline:2px solid #a0fcff;outline-offset:-1px}
+#screen .fieldNotes .track{position:static;display:grid;gap:2px;width:100%;padding:0 0 0 .35cqw;border:0;background:none;box-shadow:none;text-shadow:none;color:var(--ivory);font:550 clamp(11px,min(1.6cqw,3.1cqh),14px)/1.2 system-ui,sans-serif}
+#screen .fieldNotes .track::before{display:none}
+.waveHead,.march,.legs{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.waveHead>span:first-child,.march .etch{color:var(--brass)}
+#book .march .etch{width:1.35em;height:1.35em;fill:#8f542e}
+.legs,.waveLeg{flex:1}
+.legs{gap:7px;padding-inline:3px 0}
+.waveLeg{position:relative;height:clamp(5px,1.1cqh,7px);background:#0e0d1b;box-shadow:0 1px #a97652,inset 0 1px #0a0710,0 -1px #654552;border-radius:1px}
+.waveLeg::before{content:'';position:absolute;left:-5px;top:50%;width:6px;height:6px;transform:translateY(-50%) rotate(45deg);background:#743e32;box-shadow:inset 0 0 0 1px #d9a363,0 0 0 1px #201323;z-index:1}
+.waveLeg:is(.current,.passed)::before,.waveLeg:first-child::before{background:#ffe490;box-shadow:inset 0 0 0 1px #c3873f,0 0 5px #ffb233}
+.waveLeg i{display:block;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(#fff1ad,#ffb034 60%,#da752f);border-radius:inherit}
+#book .march.siege .etch{fill:#f09830;color:#fff3a4;filter:drop-shadow(0 0 3px #ff9435)}
+#book.inBattle #notification.show{color:#ffedb9;font-weight:550;text-wrap:pretty}
+#book.inBattle #notification.show::before{content:'';width:6px;height:6px;flex:none;transform:rotate(45deg);margin:0 9px 0 2px;background:#ffda73;box-shadow:0 0 5px #ff9626}
+@container (min-width:1130px){
+ #screen #tip{flex-direction:row;align-items:center;justify-content:space-between;gap:1.2cqw;padding-inline:.4cqw .65cqw}
+ #screen .ledgerStats{gap:1.15cqw}
+ #screen .ledgerEffect{max-width:22em;text-wrap:balance}
+ #screen .moreInfo::before{inset:2px 0}
+}
+/* A landscape notch can leave only 298px for the full collector payout, timer and HP. */
+@container (max-width:980px){
+ .fieldNotes[data-role=income] .ledgerStats{font-size:clamp(11px,1.35cqw,13px);gap:.8em;letter-spacing:-.01em}
+}
+@container (max-width:730px){
+ #screen .fieldNotes .track{padding-left:0}
+ #screen .fieldNotes .moreInfo{gap:4px}
+}
+@container (max-width:630px){
+ #book #screen .fieldNotes{--etch-size:26px}
+ #screen .fieldNotes .ledgerStats{gap:7px}
+ #screen .ledgerStats .etch{display:none}
+ #screen .noteTitle{column-gap:4px}
+ #screen .waveHead .etch{display:none}
+}
+
+/* The parchment panels use the same inks and marks as the controls that open them. */
+#modal{background:radial-gradient(ellipse at 50% 38%,#190f227d,#0c091ed9)}
+#modal .panel{--gilt:#d79547;--rule:#a162355c;--ink-red:#822e23;--lift:clamp(2px,.65cqh,4px);
+ background:linear-gradient(90deg,#aa5b2345,transparent 6% 94%,#ad5e253b),repeating-linear-gradient(162deg,#8d3c1a07 0 1px,transparent 1px 5px),radial-gradient(ellipse at 50% 28%,#fff3c6,#f9d999 78%,#efb964);
+ box-shadow:inset 0 0 0 2px #ffdd84,inset 0 0 0 5px #78391f,inset 0 0 0 6px var(--gilt),inset 0 0 0 8px #672d2088,0 4px #451f2a,0 10px 22px #0d0619b0;
+ border:3px solid #32182a;border-radius:clamp(16px,4cqh,25px) 8px;color:#3e2326}
+#modal .panel>small,#modal .insight .lead small{background:linear-gradient(90deg,#24142a44,transparent 33% 67%,#24142a44),var(--cloth);box-shadow:inset 0 1px #ffebb644,inset 0 -1px #36152e4d;color:#fff5d4;text-shadow:0 1px #21132780}
+#modal .panel>small{letter-spacing:.105em;font:650 clamp(11px,calc(2.8*var(--u)),14px)/1.15 system-ui,sans-serif}
+#modal .panel>h2{font-size:clamp(21px,calc(6.45*var(--u)),32px);line-height:1.05;display:flex;align-items:center;justify-content:center;gap:.48em}
+#modal .panel>h2::before,#modal .panel>h2::after{content:'';width:clamp(30px,7cqw,66px);height:7px;background:linear-gradient(90deg,transparent,#ae6e30);clip-path:polygon(0 44%,84% 39%,92% 0,100% 50%,92% 100%,84% 61%,0 56%)}
+#modal .panel>h2::after{transform:rotate(180deg)}
+#modal .panel>p,#modal .help p{font:450 clamp(12px,calc(3.32*var(--u)),16px)/1.3 system-ui,sans-serif}
+#modal .panel .help{display:grid;gap:0;max-width:56ch}
+#modal .help>div{display:grid;align-items:center;grid-template-columns:1.85em 1fr;gap:.7em;padding:.4em 0;border-top:1px solid var(--rule)}
+#modal .help>div:last-child{border-bottom:1px solid var(--rule)}
+#modal .help .etch{width:1.62em;height:1.62em;justify-self:center;color:var(--cloth)}
+#modal .help b,#modal .powerBrief b{color:var(--cloth);font-weight:700}
+#modal .dispatch{align-self:stretch;justify-content:center;gap:4%;font:600 clamp(12px,calc(3.35*var(--u)),16px)/1.24 system-ui,sans-serif;white-space:nowrap;padding:.58em 0;border-block:1px solid var(--rule);background:linear-gradient(90deg,transparent,#b9792d1f,transparent);font-variant-numeric:tabular-nums}
+#modal .dispatch .etch{width:1.24em;height:1.24em;color:var(--ink-red);stroke-width:2}
+#modal .powerBrief{max-width:38ch}#modal .powerBrief b{display:block;margin-bottom:.12em}
+#modal .decisions{gap:clamp(7px,1.3cqw,14px);margin-block:.25em}
+#modal .decisions .etch{color:#ffda88}
+#modal .soundLine{gap:.7em;color:#653924}
+#modal .tiny{font:500 clamp(11px,calc(2.9*var(--u)),14px)/1.2 system-ui,sans-serif}
+#modal .forecast{display:block;color:#6b3828;margin-top:2px}
+#modal .laneChoices button{border-radius:6px 6px 12px 12px;background:linear-gradient(#382636,#241a2a);color:#ffefce;box-shadow:inset 0 0 0 1px #bd864a,0 2px #7a4124}
+#modal .laneChoices button.contested:not([aria-pressed=true]){background:linear-gradient(#a74535,#702433)}
+#modal .laneChoices button[aria-pressed=true]{color:#391724;background:linear-gradient(#fff2ab,#f8b542);box-shadow:inset 0 0 0 1px #fff7af,inset 0 0 0 2px #db8432,0 2px #83341f}
+#modal .laneChoices [aria-pressed=true] strong::before{left:10%;font-size:.86em}
+#modal .laneChoices span{font-weight:500}
+#modal .commands button{border-radius:12px 5px;box-shadow:inset 0 0 0 1px #e0a65b,inset 0 0 0 3px #29132775,0 2px #492532;background:linear-gradient(#a53f32,#6b1f2d)}
+#modal .commands [data-do='order:guard']{background:linear-gradient(#256468,#163441)}
+#modal .commands strong{display:flex;align-items:center;gap:.4em;color:#ffe9a6}
+#modal .commands .etch{width:1em;height:1em}
+#modal .commands span{font-weight:500;color:#fff4da}
+#modal .panel button:focus-visible{outline:2.5px solid #12505c;outline-offset:2px}
+#modal .insight .lead small{display:flex;align-items:center;gap:.46em;padding:.42em .88em .42em .7em;border-radius:7px 2px}
+#modal .insight .lead .etch{height:1.1em;width:1.1em;color:#ffe49a}
+#modal .insight .stats{gap:0;border-block:1px solid var(--rule);background:linear-gradient(90deg,transparent,#fffae27d 44%,transparent);align-items:center}
+#modal .insight .stats div{background:none;border-radius:0;box-shadow:none;padding:2px 0}
+#modal .insight .stats div+div{border-left:1px solid var(--rule)}
+#modal .insight .tactics b{color:var(--cloth)}
+#modal .insight .live{border-radius:6px 2px;background:linear-gradient(100deg,#392536,#20172b);box-shadow:inset 3px 0 #c07933,inset 4px 0 #ffe39f;padding-left:1em}
+#modal .insight .board{box-shadow:0 1px #ffefbc,inset 0 1px 4px #322a19}
+#modal .insight .board i.src{background:var(--cloth)}
+#modal .insight .board i.src::after{content:none}
+#modal .insight .board .etch{width:68%;height:68%;color:#ffe391;position:absolute}
+@container(max-height:410px){
+ #modal .panel:has(.help){width:min(88%,565px);gap:1.55cqh;padding-block:4.2cqh}
+ #modal .help>div{padding:.28em 0}
+ #modal .panel:has(.laneChoices){gap:1.7cqh;padding-block:4.3cqh}
+ #modal .insight .lead small{padding-block:.24em}
+}
+
+/* Motion belongs to the etched detail, not its hit target or the WebGL mounts. */
+@keyframes stamp{from{opacity:.4;transform:translateY(-3px) rotate(-9deg)}70%{transform:translateY(1px) rotate(2deg)}}
+@keyframes lamplight{0%,66%,100%{opacity:0}76%{opacity:.88}88%{opacity:0}}
+@keyframes paperIn{from{opacity:.3;transform:translateY(4px)}}
+@keyframes flyColour{0%,60%,100%{transform:rotate(-2deg)}73%{transform:rotate(6deg)}83%{transform:rotate(-4deg)}}
+@keyframes traceLine{from{stroke-dashoffset:22}to{stroke-dashoffset:0}}
+@keyframes beckon{0%,66%,100%{filter:none}79%{filter:brightness(1.23) drop-shadow(0 0 3px #ffd67899)}}
+@keyframes thumbPage{from{opacity:.45;transform:translateX(-4px)}}
+@keyframes illuminate{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ #screen .insignia .etch{animation:stamp .23s ease-out}
+ #book.inBattle #notification.show{animation:paperIn .17s ease-out}
+ #screen .waveLeg i{transition:transform .28s ease-out}
+ #screen .flagMark,#modal .rallyMark{transform-origin:24% 90%;animation:flyColour 4.5s ease-in-out infinite}
+ #screen .fieldNotes .moreInfo::after{content:'';pointer-events:none;position:absolute;top:10%;right:9%;width:10px;height:10px;clip-path:polygon(50% 0,60% 38%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 38%);background:#fffde8;animation:lamplight 5.8s ease-in-out infinite}
+ #screen .chapter.on b,#screen .leaf[aria-pressed=true]>span:last-of-type,.cover .sigil,.charged .bolt{animation:beckon 4s ease-in-out infinite}
+ .episodes .trail path:last-child{animation:traceLine 4.8s linear infinite}
+ .choice .banner:enabled .pole::before,.choice .banner:enabled .pole::after{animation:beckon 5.2s ease-in-out infinite}
+ .choice .banner:nth-child(2) .pole::before,.choice .banner:nth-child(2) .pole::after{animation-delay:-2.1s}
+ .entry>*,.verdict .prizeText,#modal .panel>h2,#modal .insight h2{animation:thumbPage .21s ease-out}
+ #screen .mode[aria-pressed=true]::after{content:'';width:15px;height:2px;background:#803615;position:absolute;bottom:6px;border-radius:4px;animation:paperIn .16s ease-out}
+ #modal .panel{animation:paperIn .2s ease-out}
+ #modal .laneChoices [aria-pressed=true] strong::before,#modal .lead small .etch{animation:stamp .2s ease-out}
+ #modal .board .src .etch{animation:illuminate 2.6s ease-in-out infinite}
+ #modal .insight .board .path::after{content:'';width:65%;height:14%;background:#fffbe0;animation:illuminate 1.45s ease-in-out infinite;animation-delay:var(--delay)}
+ #book button:not(.card,.leaf,.banner,.grid button){transition:filter .14s ease-out}
+ #screen .moreInfo .etch,#modal .decisions .etch{transition:transform .16s ease-out}
+ #screen[inert] *,#screen[inert] *::before,#screen[inert] *::after{animation-play-state:paused!important}
+}
+@media(hover:hover){
+ #screen .moreInfo:hover::before{filter:brightness(1.08)}
+ #modal :is(.commands,.decisions,.laneChoices) button:hover{filter:brightness(1.14)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ #screen .moreInfo:hover .etch{transform:rotate(-8deg)}
+ #modal .decisions button:hover .etch{transform:translateX(-1px) rotate(-8deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ #book *,#book *::before,#book *::after{animation:none!important;transition:none!important}
+}

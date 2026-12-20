@@ -1,0 +1,20 @@
+{
+  "name": "Cinder Seraph",
+  "faction": "Order",
+  "upgrade_title": "Pyre Seraph",
+  "description": "The seraph is crowned in flame, wears a second burning halo and carries a caged, larger coal.",
+  "parts_added": [
+    "Crown of flame",
+    "Second halo (outer burning ring)",
+    "Enlarged censer coal cage"
+  ],
+  "triangles": {
+    "orig_mobile": 13955,
+    "rank2_mobile": 17226,
+    "rank2": 35890
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

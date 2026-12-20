@@ -1,0 +1,18 @@
+{
+  "name": "Crossbow",
+  "faction": "Free Cities",
+  "upgrade_title": "Repeating Arbalest",
+  "description": "The crossbow gains a second steel prod, a walnut bolt magazine and a guild banner on the carriage.",
+  "parts_added": [
+    "Upgrade parts on Elevation",
+    "Upgrade parts on Root"
+  ],
+  "triangles": {
+    "orig_mobile": 3596,
+    "rank2_mobile": 5268,
+    "rank2": 17576
+  },
+  "clips": [
+    "Sight the bolt"
+  ]
+}

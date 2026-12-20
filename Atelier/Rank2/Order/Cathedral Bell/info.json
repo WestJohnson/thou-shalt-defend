@@ -1,0 +1,20 @@
+{
+  "name": "Cathedral Bell",
+  "faction": "Order",
+  "upgrade_title": "Great Carillon",
+  "description": "The belfry gains a lantern spire with its own cross, red pennants and an ice-studded gilded bell.",
+  "parts_added": [
+    "Belfry lantern spire",
+    "Pennant banners",
+    "Gilded frost bands on bell"
+  ],
+  "triangles": {
+    "orig_mobile": 4633,
+    "rank2_mobile": 6554,
+    "rank2": 13656
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Man with a Clipboard",
+  "faction": "Free Cities",
+  "upgrade_title": "Guildmaster of Accounts",
+  "description": "The clerk is promoted to guildmaster: a tall burgher hat, a gold chain of office, a gilt ledger and a fat coin purse.",
+  "parts_added": [
+    "Upgrade parts on Grip1",
+    "Upgrade parts on Neck",
+    "Upgrade parts on Spine"
+  ],
+  "triangles": {
+    "orig_mobile": 7096,
+    "rank2_mobile": 9412,
+    "rank2": 26546
+  },
+  "clips": [
+    "Inventory"
+  ]
+}

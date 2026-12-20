@@ -1,0 +1,16 @@
+{
+  "name": "Runestone",
+  "faction": "Grove",
+  "upgrade_title": "Elder Menhir",
+  "description": "The same runestone bound in bronze, its runes running with amber sap under a blossoming moss crown, flanked by two young menhirs.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 1526,
+    "rank2_mobile": 2950,
+    "rank2": 5640
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

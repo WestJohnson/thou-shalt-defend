@@ -1,0 +1,16 @@
+{
+  "name": "Possessed Scarecrow",
+  "faction": "Grove",
+  "upgrade_title": "Hollow Frost King",
+  "description": "The scarecrow crowned in thorned straw, rimed with frost crystals and frost lanterns, a crow familiar on his shoulder.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 8086,
+    "rank2_mobile": 9540,
+    "rank2": 20706
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

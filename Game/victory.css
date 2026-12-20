@@ -1,0 +1,78 @@
+/* Closing beat over the live field, and the receipt's staged reveal. The overlay is a
+   sibling of #screen; nothing here transforms a .mount, .awardArt, .receipt or #screen. */
+#victory{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;cursor:pointer;touch-action:none;outline:none;-webkit-tap-highlight-color:transparent;transition:opacity .2s ease-out}
+#victory.closing{opacity:0}
+#victory .glow{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .55s ease-out;
+ background:radial-gradient(ellipse 58% 46% at 50% 36%,#ffe39a5c,#ffc85a1f 48%,transparent 72%),radial-gradient(ellipse 85% 80% at 50% 50%,transparent 55%,#1a0f22a8)}
+#victory.lost .glow{transition-duration:.35s;background:radial-gradient(ellipse 80% 75% at 50% 50%,#10132644 30%,#0b0a1ccc)}
+#victory.on .glow{opacity:1}
+#victory .crest{position:relative;margin-top:max(64px,21cqh);display:flex;flex-direction:column;align-items:center;gap:1.2cqh;opacity:0}
+#victory .crest.on{opacity:1}
+#victory small{font:800 max(11px,2.7cqh) var(--serif);letter-spacing:.14em;text-transform:uppercase;color:#ffe7a8;text-shadow:0 1px 2px #12091b,0 0 6px #1d1028}
+/* Brass-edged pennant in the faction's cloth, notched like the title ribbon. */
+#victory .pennant{position:relative;padding:1.5cqh 9cqh 1.8cqh;background:linear-gradient(#ffe7a0,#c27b34 45%,#ffd47a);clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);filter:drop-shadow(0 .8cqh 1cqh #12091bb0)}
+#victory .pennant::before{content:'';position:absolute;inset:.55cqh;clip-path:inherit;background:linear-gradient(#ffffff1c,transparent 40%,#0000003a),var(--cloth)}
+#victory .pennant h2{position:relative;font:900 min(8.6cqh,5.4cqw,54px)/1.05 var(--serif);color:#fff2ce;white-space:nowrap;text-shadow:0 .45cqh #2a1020,0 0 2.4cqh #ffcf7855}
+#victory.lost .pennant{background:linear-gradient(#a99a8a,#5c4b4a 45%,#8f8174)}
+#victory.lost .pennant::before{background:linear-gradient(#ffffff10,#00000055),#352434}
+#victory.lost .pennant h2{color:#e9dcc5;text-shadow:0 .45cqh #120a14}
+/* Three seals: earned stamps in gold, missing appear as etched outlines. */
+#victory .seals{display:flex;align-items:flex-end;gap:2.2cqh;margin-top:.4cqh}
+#victory .seals i{position:relative;font:normal 900 10.5cqh/1 var(--serif);color:transparent;-webkit-text-stroke:.38cqh #ffdb7855;opacity:0}
+#victory .seals i:nth-child(2){font-size:13cqh}
+#victory .seals i.on{opacity:1}
+#victory .seals i.earned.on{color:#ffbf2c;-webkit-text-stroke:.5cqh #8d3a1d;text-shadow:0 .7cqh #a95e2f,0 0 3cqh #ffd35a99}
+#victory .seals i.missing.on{-webkit-text-stroke:.45cqh #ffe3a0d0;filter:drop-shadow(0 .35cqh .25cqh #1c0f24c0)}
+#victory .seals i::after{content:'';position:absolute;left:50%;top:55%;width:120%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:.5cqh solid #fff1b5;opacity:0;pointer-events:none}
+#victory .skip{margin-top:1.6cqh;padding:.3cqh 1.8cqh;border-radius:2cqh;background:#1a1226a8;font:550 max(11px,2.8cqh) system-ui;color:#fff2ced8;opacity:0;transition:opacity .3s}
+#victory .skip.on{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+ #victory .crest.on{animation:hoist .34s cubic-bezier(.2,1.25,.4,1)}
+ #victory.lost .crest.on{animation:settle .5s ease-out}
+ #victory .seals i.earned.on{animation:sealStamp .26s cubic-bezier(.3,1.4,.5,1)}
+ #victory .seals i.earned.on::after{animation:sealRing .42s ease-out}
+ #victory .seals i.missing.on{animation:settle .3s ease-out}
+}
+@keyframes hoist{from{opacity:0;transform:translateY(-4cqh) scale(.92)}}
+@keyframes settle{from{opacity:0;transform:translateY(-1cqh)}}
+@keyframes sealStamp{from{opacity:0;transform:scale(1.9) rotate(-14deg)}62%{opacity:1;transform:scale(.9) rotate(3deg)}}
+@keyframes sealRing{from{opacity:.95;scale:.4}to{opacity:0;scale:1.25}}
+
+/* Receipt reveal. Hidden only until the page is loaded (.go), then each --step
+   enters 140 ms after the previous one. Only a first clear or new best adds the flourish. */
+@media(prefers-reduced-motion:no-preference){
+ .receipt.fresh:not(.go) .verdict [style*="--step"]{opacity:0}
+ .receipt.fresh:not(.go) .verdict .trophy i{animation:none}
+ .receipt.fresh.go .verdict [style*="--step"]{animation:revealStep .22s ease-out backwards;animation-delay:calc(var(--step) * 140ms)}
+ .receipt.fresh.go .verdict .trophy i{animation-delay:calc(140ms + var(--n) * 110ms)}
+ .receipt.fresh.go .verdict .prizeText{animation-name:revealStep}
+ .receipt.flourish.go .verdict .prizeText small{animation:ribbonIn .3s cubic-bezier(.2,1.3,.4,1) backwards;animation-delay:300ms}
+ .receipt.flourish.go .rays{animation:raysIn .9s ease-out backwards,raysTurn 24s linear infinite}
+ .receipt.flourish.go .halo{animation:haloPulse 1.1s ease-out 280ms backwards}
+}
+.receipt .trophy i:nth-child(1){--n:0}.receipt .trophy i:nth-child(2){--n:1}.receipt .trophy i:nth-child(3){--n:2}
+/* Gilded rays behind the prize: a sibling of the mount, never its ancestor. */
+.receipt .rays{position:absolute;left:50%;top:var(--axis);width:min(78cqh,40cqw);aspect-ratio:1;translate:-50% -50%;border-radius:50%;pointer-events:none;
+ background:repeating-conic-gradient(from 0deg,#ffe28a3a 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(closest-side,#000 30%,transparent);mask:radial-gradient(closest-side,#000 30%,transparent)}
+.receipt.flourish .prizeText small{box-shadow:0 0 0 .3cqh #ffd36c}
+@keyframes revealStep{from{opacity:0;transform:translateY(1.2cqh)}}
+@keyframes ribbonIn{from{opacity:0;transform:scaleX(.35)}}
+@keyframes raysIn{from{opacity:0}}
+@keyframes raysTurn{to{rotate:360deg}}
+@keyframes haloPulse{from{box-shadow:0 0 0 1.4cqh #ffdb7822,0 0 0 1.7cqh #ffdb7888,0 0 14cqh #ffd257}}
+
+/* First clear of the chapter before upgrades open: a compact lesson card. */
+.verdict .lesson{display:flex;align-items:center;gap:1.6cqh;width:100%;padding:.9cqh 1.6cqh;border:1px solid #b4733a99;border-radius:1.6cqh .6cqh;background:linear-gradient(90deg,#fff6cf99,#ffe6a066);text-align:left}
+.verdict .lesson p{font:500 max(11.5px,2.95cqh)/1.22 system-ui;color:var(--paper-ink);text-wrap:pretty}
+.verdict .lesson p small{display:block;font:900 max(10.5px,2.5cqh) var(--serif);letter-spacing:.1em;color:#8c301e;margin-bottom:.2cqh}
+.verdict .lesson p b{color:#8c2c1d;white-space:nowrap}
+.verdict .lesson .sketch{flex:none;display:flex;align-items:center;gap:.5cqh;color:#5a2a24}
+.verdict .lesson .sketch>.etch{width:max(20px,5.4cqh);height:max(20px,5.4cqh)}
+.verdict .lesson .sketch>i{font:italic 800 max(11px,2.7cqh) var(--serif)}
+.verdict .lesson .ranked{position:relative;display:grid;place-items:center;width:max(34px,8.6cqh);aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff5cf,#f0c06c);box-shadow:inset 0 0 0 max(2px,.55cqh) #ffd447,inset 0 0 0 max(3px,.85cqh) #5a2c1d}
+.verdict .lesson .ranked .etch{width:52%;height:52%}
+.verdict .lesson .ranked b{position:absolute;right:-1.4cqh;top:-.9cqh;padding:.1cqh .8cqh;border-radius:.7cqh;background:#272139;color:#ffce59;font:800 max(10px,2.4cqh)/1.3 system-ui;box-shadow:0 0 0 1.5px #ffce59}
+/* Make room at the smallest phone: tighten the page around the card, keep every line. */
+.verdict.taught{gap:1cqh;padding-block:2.6cqh}
+.verdict.taught .prizeText{padding:1.1cqh 0}.verdict.taught .prizeText h3{margin:.6cqh auto}
+@media(prefers-reduced-motion:no-preference){.receipt.fresh.go .verdict .lesson .ranked{animation:sealStamp .3s cubic-bezier(.3,1.4,.5,1) backwards;animation-delay:620ms}}

@@ -1,0 +1,22 @@
+{
+  "name": "Holy Water Sprinkler",
+  "faction": "Order",
+  "upgrade_title": "Grand Aspergillum",
+  "description": "The font is crowned in gold, raises a lily cross and sprouts a second ring of holy-water jets.",
+  "parts_added": [
+    "Gilded font crown",
+    "Raised cross with lily",
+    "Second jet tier (8 gilded nozzles + ice beads)",
+    "Stepped gilded plinth with lilies",
+    "Twin processional pennants"
+  ],
+  "triangles": {
+    "orig_mobile": 4634,
+    "rank2_mobile": 8338,
+    "rank2": 17372
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

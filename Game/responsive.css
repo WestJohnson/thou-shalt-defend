@@ -1,0 +1,113 @@
+/* The page, button faces and live card rack scale separately. Use real
+   layout dimensions so WebGL mounts and pointer targets remain aligned. */
+#book{
+ --u:min(1cqh,calc(2.6px + .4cqh));
+ --action:clamp(3.55px,calc(2.7px + .215cqh),4.75px);
+ --dial:clamp(44px,calc(10*var(--action)),48px);
+}
+#screen{font-size:calc(3.25*var(--u))}
+#loading{font-size:max(16px,calc(4.4*var(--u)))}
+button{height:var(--dial);padding:0 calc(2.5*var(--action));font-size:max(12px,calc(3.35*var(--action)));font-weight:600;border-radius:9px}
+button svg{width:calc(5.25*var(--action));height:calc(5.25*var(--action))}
+.primary{height:max(44px,calc(10.5*var(--action)));padding:0 calc(5*var(--action));font-size:max(14px,calc(4*var(--action)))}
+.icon,.speed{width:var(--dial)}
+/* The rim, depth and studs must shrink with the face, not the screen. */
+:is(.title,.map,.panel) .primary{border-radius:24px 8px / 48% 26%;box-shadow:inset 0 0 0 1px #b45521,inset 0 0 0 3px #ffeb91,0 3px #73252a,0 4px #2d1323,0 6px 9px #140a1e70}
+:is(.title,.map,.panel) .primary:before,:is(.title,.map,.panel) .primary:after{width:calc(1.25*var(--action));left:calc(1.8*var(--action));box-shadow:inset 1px 1px #6f2923,1px 1px #fff5af}
+:is(.title,.map,.panel) .primary:after{left:auto;right:calc(1.8*var(--action))}
+:is(.title,.map,.panel) .primary:active{translate:0 2px;box-shadow:inset 0 0 0 2px #ab4f21,inset 0 0 0 3px #ffe97b,0 1px #31182b}
+:is(.title,.map,.factions,.panel) .icon{box-shadow:inset 0 0 0 2px #f6b258,inset 0 0 0 3px #8c432d,0 2px #251528,0 3px 6px #100d1b88}
+h1,h2,h3{text-shadow:0 calc(.5*var(--u)) #30132b,0 calc(.9*var(--u)) calc(1.7*var(--u)) #170d27}
+h2{font-size:calc(6.8*var(--u))}
+small{font-size:max(11px,calc(2.8*var(--u)));font-weight:700}
+
+/* Title */
+h1{font-size:min(calc(14.8*var(--u)),7.8cqw);letter-spacing:calc(-.55*var(--u));-webkit-text-stroke:calc(.25*var(--u)) #341525}
+h1 span{font-size:calc(6.2*var(--u));letter-spacing:calc(.85*var(--u));margin-bottom:calc(1.5*var(--u))}
+.sigil{font-size:calc(7*var(--u))}
+.ribbon{font-size:max(11px,calc(3*var(--u)));padding:calc(1.15*var(--u)) calc(7*var(--u));letter-spacing:calc(.36*var(--u))}
+.title .ribbon{padding-inline:calc(5*var(--u))}
+.title .cover p{font-size:max(13px,calc(3.6*var(--u)));font-weight:400;line-height:1.25}
+.title .primary{font-size:calc(4.35*var(--action));height:max(44px,calc(11.3*var(--action)));min-width:calc(41*var(--action))}
+.title .cover .row button,.library,.awardArt button{font-size:max(13px,calc(3.55*var(--action)));padding-inline:calc(2.7*var(--action));border-radius:10px 5px;box-shadow:inset 0 0 0 1.5px #ffc872,0 2px #180f29}
+.library svg{width:calc(4.25*var(--action));height:calc(4.25*var(--action))}
+.title .cover .row{margin-top:calc(2.9*var(--action));gap:calc(1.5*var(--action))}
+.sealCount{font-size:calc(4.2*var(--u))}
+.volume{font-size:max(13px,calc(3.5*var(--action)));padding-inline:calc(2.6*var(--action))}
+.guide .top h2{font-size:calc(6.2*var(--u))}
+
+/* Oath banners: the crest mounts keep their boxes; only the caption shrinks. */
+.choice .banner h3{font-size:min(calc(5.7*var(--u)),3.4cqw)}
+.choice .banner p{font-size:max(12px,calc(3.14*var(--u)));font-weight:500;min-height:calc(7.6*var(--u))}
+.choice .banner b{font-size:max(12px,calc(3.12*var(--u)))}
+.blessing{font-size:max(12px,calc(3.7*var(--u)))}
+
+/* Chapter map and muster */
+.map .top h2 span{font-size:calc(4.45*var(--u))}
+.map .brief p{font-size:max(13px,calc(3.65*var(--u)))}
+.map .brief h2{font-size:calc(6.4*var(--u))}
+.map .brief strong{font-size:max(14px,calc(3.9*var(--u)))}
+.brief .preview{font-size:max(13px,calc(3.65*var(--action)));padding:0 calc(2*var(--action));gap:calc(1.5*var(--action));border-radius:7px}
+.brief .preview span{font-size:calc(5*var(--action))}
+.muster .primary{padding-inline:calc(4.7*var(--action))}
+.verdict .row button{padding-inline:calc(2.35*var(--action))}
+.verdict .row .primary{padding-inline:calc(3.7*var(--action))}
+/* The numbered seal sits inside a larger invisible chapter target. */
+.episodes .chapter{--d:min(10.4cqh,7cqw,72px);height:max(44px,calc(var(--d) * 1.16))}
+.chapter b{font-size:calc(var(--d)*.51);border-width:2px;box-shadow:0 3px #40182a,0 4px 6px #0e091ec7,inset 0 0 0 3px #ffc862,inset 0 0 0 4px #ad5617}
+.chapter:disabled b{font-size:calc(var(--d)*.41);box-shadow:0 2px #210e22,0 3px 5px #140e2388,inset 0 0 0 2px #ae7e50,inset 0 0 0 3px #362237}
+.chapter.on b{box-shadow:0 2px #702928,0 0 0 5px #ffce5055,0 0 20px #ffbf2ae0,inset 0 0 0 2px #fff8b6,inset 0 0 0 4px #ca7621}
+.chapter small{font-size:max(12px,calc(.3 * var(--d)));letter-spacing:-.08em;-webkit-text-stroke:.55px #5b2416}
+.chapter small svg{width:calc(.44*var(--d));height:calc(.44*var(--d))}
+.leaf,.muster .leaf{max-height:100px;max-width:80px;border-width:2px;border-radius:34px 34px 8px 8px}
+.leaf i{width:min(3.3cqh,18px);height:min(2.8cqh,15px);border-width:2px}
+.leaf i:before{border-width:2px}
+.leaf>span:last-of-type{font-size:max(11px,calc(3.05*var(--action)));font-weight:700;letter-spacing:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* folio.css pins muster leaves to 44px below 17:10, which on tablets and
+   desktop squeezes the defender niches and runs their names together. */
+@container (aspect-ratio < 17/10) and (min-height:480px){
+ .muster .leaf{width:clamp(44px,6.8cqw,13cqh);flex-shrink:1;min-width:44px}
+}
+
+/* Parchment panels and modals: narrower measure on large screens. */
+.panel{font-size:calc(3.4*var(--u));padding:calc(5*var(--u)) calc(6*var(--u))}
+#modal .panel{width:min(77%,calc(138*var(--u)));gap:calc(2.3*var(--u))}
+.panel>small{padding:calc(.84*var(--u)) calc(6*var(--u));letter-spacing:calc(.25*var(--u));font-weight:800}
+.panel h2{font-size:calc(6.7*var(--u))}
+.panel p{font-size:max(12px,calc(3.43*var(--u)));font-weight:500}
+.help p{text-wrap:pretty}
+.tiny{font-size:max(11px,calc(3*var(--u)))}
+.trophy{font-size:calc(7*var(--u))}.trophy i:nth-child(2){font-size:calc(9*var(--u))}
+#modal .laneChoices,#modal .commands{max-width:calc(122*var(--action));gap:calc(1.45*var(--action))}
+#modal :is(.laneChoices,.commands) button{min-height:max(46px,calc(11.5*var(--action)))}
+#modal :is(.laneChoices,.commands) strong{font-size:max(16px,calc(4.35*var(--action)))}
+#modal :is(.laneChoices,.commands) span{font-size:max(11px,calc(3*var(--action)));font-weight:600}
+
+/* Battle report */
+.showcase b{font-size:calc(4*var(--u))}
+.entry h2,.verdict :is(h2,h3){font-size:min(calc(6.4*var(--u)),3.35cqw)}
+.verdict h2{font-size:calc(7.1*var(--u))}
+.entry small,.verdict small{font-size:max(11px,calc(2.88*var(--u)));font-weight:800}
+.entry p,.verdict p{font-size:max(12px,calc(3.3*var(--u)));font-weight:500}
+.entry strong{font-size:calc(3.75*var(--u))}
+.verdict .tally{font-size:max(12px,calc(3.1*var(--u)));font-weight:600}
+.verdict .trophy{font-size:calc(7*var(--u))}.verdict .trophy i:nth-child(2){font-size:calc(8.2*var(--u))}
+.prizeText small{padding:calc(.6*var(--u)) calc(4*var(--u))}
+.prizeText h3{font-size:min(calc(5.9*var(--u)),3.35cqw)}
+.verdict strong{font-size:max(13px,calc(3.75*var(--u)))}
+.verdict b[role=alert]{font-size:max(11px,calc(2.8*var(--u)))}
+@container (max-width:760px){.verdict h2{font-size:calc(6.5*var(--u))}}
+
+/* The rack uses its own clamped unit from mobile.css. */
+#screen .rail #coins{font-size:max(16px,calc(4.65*var(--rack)))}
+#screen .rail #hearts{font-size:max(14px,calc(4.35*var(--rack)))}
+#screen .rail .card b{font-size:max(12px,calc(3.35*var(--rack)));font-weight:700}
+#screen .rail :is(.icon,.speed,.tool){font-size:max(15px,calc(3.9*var(--rack)));font-weight:650}
+#screen .rail .tool b{font-size:max(11.5px,calc(3*var(--rack)));font-weight:700}
+#screen .purse .orders{font-size:max(11px,calc(2.9*var(--rack)));font-weight:700}
+#screen .rail .launch{font-size:max(14px,calc(4*var(--rack)))}
+#screen .rail.large .launch{font-size:clamp(13px,calc(3*var(--rack)),17px)}
+#notification{font-size:max(11px,calc(2.95*var(--u)));font-weight:600;padding:calc(.6*var(--u)) calc(2*var(--u))}
+#screen .track,#screen .tip,body:is([data-screen=ready],[data-screen=play]) #notification{font-size:max(11px,calc(2.95*var(--u)));font-weight:600;letter-spacing:.01em}
+#screen .tip,body:is([data-screen=ready],[data-screen=play]) #notification{padding:calc(.6*var(--u)) calc(2*var(--u));text-wrap:balance}
+#screen .track{padding:calc(.5*var(--u)) calc(1.6*var(--u))}

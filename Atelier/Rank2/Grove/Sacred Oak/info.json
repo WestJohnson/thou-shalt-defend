@@ -1,0 +1,16 @@
+{
+  "name": "Sacred Oak",
+  "faction": "Grove",
+  "upgrade_title": "Elder Grove Oak",
+  "description": "The oak grown older and broader, buttress roots, a bronze girdle and blossoms through the canopy hung with amber sap lanterns.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 4900,
+    "rank2_mobile": 7110,
+    "rank2": 19918
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

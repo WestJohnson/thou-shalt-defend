@@ -1,0 +1,542 @@
+{
+  "Cinder Seraph": {
+    "Master": {
+      "path": "Finals/Order/Cinder Seraph/L0.glb",
+      "sha256": "bd01487be921d7122cbc75d393df564187a7c751f38dfcac98983d1a784c35ab"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Cinder Seraph/L1.glb",
+      "sha256": "626f58cbc145efdec784b1f811c375eec7874d7447dca374acdbdfc1d7fdacfe"
+    },
+    "Far": {
+      "path": "Finals/Order/Cinder Seraph/L2.glb",
+      "sha256": "1f79aa808ab63944b50bb201d5ed671bcec0a28accd8c873837eb3d5130318a5"
+    }
+  },
+  "All-Seeing Wheel": {
+    "Master": {
+      "path": "Finals/Order/All-Seeing Wheel/L0.glb",
+      "sha256": "ec7d100f8a112d4f8caf946c969ebcf3200c9047f5bf8b582f9a2b3e984c4e75"
+    },
+    "Mobile": {
+      "path": "Finals/Order/All-Seeing Wheel/L1.glb",
+      "sha256": "d7fbd024ec8d88df022589388aef00621b70818986b43acaf988146eaba0444e"
+    },
+    "Far": {
+      "path": "Finals/Order/All-Seeing Wheel/L2.glb",
+      "sha256": "fc1e9f9835e9c753d8aa86007bc35d18ce866e4775c03b676bef1bc16d126924"
+    }
+  },
+  "Fourfold Guardian": {
+    "Master": {
+      "path": "Finals/Order/Fourfold Guardian/L0.glb",
+      "sha256": "6eeb3f2e62d2d94889f140c387ecea19b14df6a643a0a49de7d0e52d633c7f5c"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Fourfold Guardian/L1.glb",
+      "sha256": "b1b472c9d040614e3ac997339b1184fbaab80ba052c96992b1f778a82ea12c91"
+    },
+    "Far": {
+      "path": "Finals/Order/Fourfold Guardian/L2.glb",
+      "sha256": "b4fa0cb1737a6306e3bfb2f780bec06374ebc822584513e848b01a25788b2d7e"
+    }
+  },
+  "Biblically Accurate Angel": {
+    "Master": {
+      "path": "Finals/Order/Biblically Accurate Angel/L0.glb",
+      "sha256": "b0a13981a3e27def574523db1dd4f44bb7ca4413100e9ae6d18623063da40631"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Biblically Accurate Angel/L1.glb",
+      "sha256": "c9cfef89f2141d1fadc77c42826ada188db4a96718d68a0b3e0c0d97f5b459b0"
+    },
+    "Far": {
+      "path": "Finals/Order/Biblically Accurate Angel/L2.glb",
+      "sha256": "bb8d12c48c9bd5728ae6429096902f7db57a9f8788f791c58962936085cffc30"
+    }
+  },
+  "Brother Bonk": {
+    "Master": {
+      "path": "Finals/Order/Brother Bonk/L0.glb",
+      "sha256": "84c089cef631a4a09cdd9cc1d78f45bde55f21c6586da9f8c87f5e277e933f3c"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Brother Bonk/L1.glb",
+      "sha256": "37c95a39075163ade6348524369963fc57b43eb1bee4947f3efd1cc64b342f12"
+    },
+    "Far": {
+      "path": "Finals/Order/Brother Bonk/L2.glb",
+      "sha256": "070f6fb3d20b5e0b1933bd554c49e524691013ccbebf663140a4225f0255051d"
+    }
+  },
+  "Holy Water Sprinkler": {
+    "Master": {
+      "path": "Finals/Order/Holy Water Sprinkler/L0.glb",
+      "sha256": "ad5e033e79f8d0ab47ec2062ef4332c7aa1d258264e354955c7c38a92aeb6c28"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Holy Water Sprinkler/L1.glb",
+      "sha256": "9a73f2777bf10b9f7a56b92c20c3076debde51e35ce52a1c81c9c7a576c74875"
+    },
+    "Far": {
+      "path": "Finals/Order/Holy Water Sprinkler/L2.glb",
+      "sha256": "ccdfa022e6eef30177496656824bd84f81bd32b796055dfa1a3651e1e48a1d7b"
+    }
+  },
+  "Collection Plate": {
+    "Master": {
+      "path": "Finals/Order/Collection Plate/L0.glb",
+      "sha256": "1f958f0846e59559f23b941a18c2c83ecf960a1ce01aed106d2d08ec799414b1"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Collection Plate/L1.glb",
+      "sha256": "84f14b7aab4a42d1b6754b8bf0e721e9a952a1db78550407b614fda448d76720"
+    },
+    "Far": {
+      "path": "Finals/Order/Collection Plate/L2.glb",
+      "sha256": "50825ed0955ad5b3b8cc7fece7e329b3fc7257f9d894f15b082acb2d19493f6d"
+    }
+  },
+  "Sister Superior": {
+    "Master": {
+      "path": "Finals/Order/Sister Superior/L0.glb",
+      "sha256": "8e695799e818a85394c38509b32865b4dab0295eff493381b0a9c302482d6a0d"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Sister Superior/L1.glb",
+      "sha256": "87f77c2c39ac7b191bf029956006b918a688aee4f8e11a6fa011e5ca8448fb41"
+    },
+    "Far": {
+      "path": "Finals/Order/Sister Superior/L2.glb",
+      "sha256": "5dab30b9b495c63fdf5be5492477bd32b0c6ac9097a334b45bd6917971924248"
+    }
+  },
+  "Confessional Booth": {
+    "Master": {
+      "path": "Finals/Order/Confessional Booth/L0.glb",
+      "sha256": "ea49c899458896aa83fee9e9edb547d43c426b1e70857c9cb2d93a0f962a75e8"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Confessional Booth/L1.glb",
+      "sha256": "1aee33136c492d2c23dfc08bd426f578801894d8a4458bf22e69e6fdc394f7c6"
+    },
+    "Far": {
+      "path": "Finals/Order/Confessional Booth/L2.glb",
+      "sha256": "5e33bfe7b7bc0d2bc5de4c545f44fba37e6ada3d61f660909917ec9ee91e1b29"
+    }
+  },
+  "Choir Boys": {
+    "Master": {
+      "path": "Finals/Order/Choir Boys/L0.glb",
+      "sha256": "3cb8b1ba1362b9a12a5f66768ba764993bef307d295f921d2a3182706f0e29b7"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Choir Boys/L1.glb",
+      "sha256": "aad946f67a3d3aa55322b7452166dcb7518c4d833181cd24a2dcac1316b2e490"
+    },
+    "Far": {
+      "path": "Finals/Order/Choir Boys/L2.glb",
+      "sha256": "7e9605670288646be0f4dfda53d9dc207e9a36e765a61e03608c67a409287d60"
+    }
+  },
+  "The Exorcist": {
+    "Master": {
+      "path": "Finals/Order/The Exorcist/L0.glb",
+      "sha256": "194325d1440fe94efd732b34ad843c3a7ed10bbf980484f72b1ca8a8beaf9fe8"
+    },
+    "Mobile": {
+      "path": "Finals/Order/The Exorcist/L1.glb",
+      "sha256": "169b1c0e6d4e2a84e5522a8db33b894829dc813a16c6857ed16ab2dd73879e9f"
+    },
+    "Far": {
+      "path": "Finals/Order/The Exorcist/L2.glb",
+      "sha256": "7885b524417e27a676e12f9c8069b1a8f69e3d969b307bd69da91980ca0ca17c"
+    }
+  },
+  "Medieval Monk": {
+    "Master": {
+      "path": "Finals/Order/Medieval Monk/L0.glb",
+      "sha256": "d904ecfb7eea05c78966d532a7e0c9af8826df7dcb94b7463a28d2b37fba4bfb"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Medieval Monk/L1.glb",
+      "sha256": "2a3095aac21288a55ff75d163aacd2720e9902f39a3bc6dfe930b199003d59bc"
+    },
+    "Far": {
+      "path": "Finals/Order/Medieval Monk/L2.glb",
+      "sha256": "fec99d1eed8c543841616301b8c45c9d6db92a2fc8f228f7c5f30ffc2a696a8d"
+    }
+  },
+  "Cathedral Bell": {
+    "Master": {
+      "path": "Finals/Order/Cathedral Bell/L0.glb",
+      "sha256": "cb97ffe326fd7ded94dce3715fc57741f3a3d6a4239d4b611061ba749f229d4d"
+    },
+    "Mobile": {
+      "path": "Finals/Order/Cathedral Bell/L1.glb",
+      "sha256": "7a9acae168c0adf459a8d568b275e63817b95b52fcdf090550396a6499c4898d"
+    },
+    "Far": {
+      "path": "Finals/Order/Cathedral Bell/L2.glb",
+      "sha256": "00d415dee4a892634755a63200decd908047fbece4f12a4a56dd8c220a742c0e"
+    }
+  },
+  "The Inquisitor": {
+    "Master": {
+      "path": "Finals/Order/The Inquisitor/L0.glb",
+      "sha256": "c3be34063d502dee1aae11ed4bc3710860fca1b64f75788393db08d372d06959"
+    },
+    "Mobile": {
+      "path": "Finals/Order/The Inquisitor/L1.glb",
+      "sha256": "8bd31a225e87f657c742f5922017189c6b58330cdd115b607079d2fec2bf50cf"
+    },
+    "Far": {
+      "path": "Finals/Order/The Inquisitor/L2.glb",
+      "sha256": "22823baa4139d4e79ba7ed73b26248dad26beb0094e40ce9365e9e7ad8fcaaa8"
+    }
+  },
+  "The Popemobile": {
+    "Master": {
+      "path": "Finals/Order/The Popemobile/L0.glb",
+      "sha256": "b8779b92c4b4034ac075509b10ce794079a2cc7a7d95297ab84ae928c31aebf2"
+    },
+    "Mobile": {
+      "path": "Finals/Order/The Popemobile/L1.glb",
+      "sha256": "ac20d693970f1940af51141d81f2097d61baf44ec17bddeccae4fe2bebbb3c8f"
+    },
+    "Far": {
+      "path": "Finals/Order/The Popemobile/L2.glb",
+      "sha256": "f53e6b92292d1f97a254617b71bfa44e6e483bf3b57b907c80a55c293bc42e35"
+    }
+  },
+  "Thorn Regent": {
+    "Master": {
+      "path": "Finals/Grove/Thorn Regent/Hero.glb",
+      "sha256": "5ffb0be2e09c577839d012b53e6cf6e3fc42e8ef45801f8faeb70a49dd4bc876"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Thorn Regent/Lane.glb",
+      "sha256": "e611cfff2eb7b54484bc697de8ff1014dabae851524b5ef30a5eba334f299eaf"
+    }
+  },
+  "The Wolfbound": {
+    "Master": {
+      "path": "Finals/Grove/The Wolfbound/Hero.glb",
+      "sha256": "0f77154551b3b76feee13788c5f92a298d278f4557ba1f78a1f1ca056b3478d5"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/The Wolfbound/Lane.glb",
+      "sha256": "6ae84466d9214d43ce327b94242f7d9ed11c477d99adb0d434fcb08ba3695ae7"
+    }
+  },
+  "Mildly Intoxicated Druid": {
+    "Master": {
+      "path": "Finals/Grove/Mildly Intoxicated Druid/Hero.glb",
+      "sha256": "ac3e83de58c373448e5d4e5f064a75ea8d0a37ab973fd3e0fdae8b71b12d9071"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Mildly Intoxicated Druid/Lane.glb",
+      "sha256": "939bdcec5ca106b4576af7891201cbbad182875e2b962793eca726f1f283647a"
+    }
+  },
+  "Angry Goat": {
+    "Master": {
+      "path": "Finals/Grove/Angry Goat/Hero.glb",
+      "sha256": "fe29f8698ec00bd66080cd19f3bead9b4cd2f5f06e7a3736a54c81c3addf96f4"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Angry Goat/Lane.glb",
+      "sha256": "ac1ee21248d631845c2f1c4b6743a5017dd7539e286454f59f4be04f9be497a5"
+    }
+  },
+  "Sacred Goat": {
+    "Master": {
+      "path": "Finals/Grove/Sacred Goat/Hero.glb",
+      "sha256": "6432044bff6090adf702a50991ad8defc16f646eacadde8017b59556f58b6aed"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Sacred Goat/Lane.glb",
+      "sha256": "f3c40d0d77cb874991c779cf8b3221b4b75564d352f1865cea17514e8a486c46"
+    }
+  },
+  "Sacred Oak": {
+    "Master": {
+      "path": "Finals/Grove/Sacred Oak/Hero.glb",
+      "sha256": "606f968d5c6e313255728b1d9bc2059b358a9dd2a92877b37d06c31a908d4972"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Sacred Oak/Lane.glb",
+      "sha256": "0c40fb122dbb91e680df9ec47dc30d9fcbff2638b8a59179b5c2f1a41113e4c2"
+    }
+  },
+  "Bog Witch": {
+    "Master": {
+      "path": "Finals/Grove/Bog Witch/Hero.glb",
+      "sha256": "9a294dc352fa461e1120b838161c87a0bd921d1f7f9b689f766447682fcee78c"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Bog Witch/Lane.glb",
+      "sha256": "4dd28ddbaefe0ddd03af3795b674703e0a8faf5b475e23cc7819be01e78627ef"
+    }
+  },
+  "Runestone": {
+    "Master": {
+      "path": "Finals/Grove/Runestone/Hero.glb",
+      "sha256": "c41d9320e1bbaa2435584b17b571537453714a0c083f83492ab388d97a4a587b"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Runestone/Lane.glb",
+      "sha256": "c8cb0e1cbaf25551979401889a3b0430c977898b9e51426a282fefcf76be4930"
+    }
+  },
+  "Mushroom Shaman": {
+    "Master": {
+      "path": "Finals/Grove/Mushroom Shaman/Hero.glb",
+      "sha256": "98b072babd1b0c230e5e42e324fd73ed87d21a7828770b9853c92b5bbd72e24b"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Mushroom Shaman/Lane.glb",
+      "sha256": "7a97debfcd8d0f3fabe60b747a4d61ce997776bfe31f2e266dd4c1a4332d4c3d"
+    }
+  },
+  "Wicker Giant": {
+    "Master": {
+      "path": "Finals/Grove/Wicker Giant/Hero.glb",
+      "sha256": "ee901e15bf9f1ef74a21b4e28e7572d4a7199e3faa000984429b270400dc4f6d"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Wicker Giant/Lane.glb",
+      "sha256": "f8263c9a03e89577c4d7966e7f50ea67902092c97fff7fa6807e7ee20693ed3d"
+    }
+  },
+  "Forest Nymph": {
+    "Master": {
+      "path": "Finals/Grove/Forest Nymph/Hero.glb",
+      "sha256": "f7e7c9d3be2ae5345a389ab8c58e96ff158bec954c5330ae2ddadfe9f70606b8"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Forest Nymph/Lane.glb",
+      "sha256": "40b267934920e51867f16fa18637c448a25735329cf109b9674685ad51e5de01"
+    }
+  },
+  "Werewolf": {
+    "Master": {
+      "path": "Finals/Grove/Werewolf/Hero.glb",
+      "sha256": "af6507c7f54d44a6ca737bde714275e5155f97cc27b91dd46d9550c55339f0b5"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Werewolf/Lane.glb",
+      "sha256": "048adf1027c0a130dd3b30e42a57d44280ee377b0bb0bfac227c17b46e6feba6"
+    }
+  },
+  "Possessed Scarecrow": {
+    "Master": {
+      "path": "Finals/Grove/Possessed Scarecrow/Hero.glb",
+      "sha256": "6831cfc079283d34d1c414b690a66221a56a0e783dac6c5597e9cc0b5406a307"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Possessed Scarecrow/Lane.glb",
+      "sha256": "b8fef86f77887fb724e653b523202ec433a19bb807f232654c1647380d85f39e"
+    }
+  },
+  "Thunder God": {
+    "Master": {
+      "path": "Finals/Grove/Thunder God/Hero.glb",
+      "sha256": "b385bb573e11eee28ebc156e665aa87bb910dea48b9802d187e6dc9839344e8b"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Thunder God/Lane.glb",
+      "sha256": "84c3ee85b04796f90665a6e9935220e85628d382dca59db1a36a0dafda88b878"
+    }
+  },
+  "Unreasonably Large Boar": {
+    "Master": {
+      "path": "Finals/Grove/Unreasonably Large Boar/Hero.glb",
+      "sha256": "eede2f4e481519b2f92ffbe21a5c20b47ca84db3db74d9ed4c5c0eade1c31828"
+    },
+    "Mobile": {
+      "path": "Finals/Grove/Unreasonably Large Boar/Lane.glb",
+      "sha256": "3212314f5e7a1fdbe9e389f15e1dc56d10a3bcaca13d10ec1528d41a0688ccde"
+    }
+  },
+  "Catapult": {
+    "Master": {
+      "path": "Finals/FreeCities/Catapult/model.glb",
+      "sha256": "7ebf1286b82fe0770c7e829d84d8e9d8c8014a581a15615ca9da06c928f49e41"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Catapult/mobile.glb",
+      "sha256": "93c49e659037da8d908004e9f59e0e1b45dfbdc39f7ddbcb9182ff5a5f6eb846"
+    }
+  },
+  "Crossbow": {
+    "Master": {
+      "path": "Finals/FreeCities/Crossbow/model.glb",
+      "sha256": "9ba54de2e6f04cc3ccb261b7a4e06dfa9b4d4d0fd6d123c452d3ef61c0d6fe4b"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Crossbow/mobile.glb",
+      "sha256": "547a658ed08c53de87eac45a3d2f0019265225626a71359b22bd75ababe0b193"
+    }
+  },
+  "Gunpowder": {
+    "Master": {
+      "path": "Finals/FreeCities/Gunpowder/model.glb",
+      "sha256": "63e9be9f3ddbc7fa7be117339cf902b75d0493c7198ad5f3cb070f9a21e40ac0"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Gunpowder/mobile.glb",
+      "sha256": "acedb18713f9a6764e36a2b7c2c31cb5e0fe9b43bdc10e9e15e1a7a4ceb6c037"
+    }
+  },
+  "Scientific Instruments": {
+    "Master": {
+      "path": "Finals/FreeCities/Scientific Instruments/model.glb",
+      "sha256": "0fbec48b425efb8c023b1f26121d1f30129e2edb260e3fd5e7ee32b3369559fe"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Scientific Instruments/mobile.glb",
+      "sha256": "b684a81e09fc517df3469105a7a6bf460adca2a1dd609603b17a95930a918fe6"
+    }
+  },
+  "Extremely Skeptical Philosopher": {
+    "Master": {
+      "path": "Finals/FreeCities/Extremely Skeptical Philosopher/model.glb",
+      "sha256": "df8cd7efc3a621711789bd56852df417892b3982ccc7624b719906c16505ae90"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Extremely Skeptical Philosopher/mobile.glb",
+      "sha256": "99cc469cfdf6a333eff62ac2acb2f6cf0f0f5094b573b1a41d64242f3e0ed761"
+    }
+  },
+  "Man with a Clipboard": {
+    "Master": {
+      "path": "Finals/FreeCities/Man with a Clipboard/model.glb",
+      "sha256": "a7df0e33ed9e946e996dc8cfeeee9a9bedb2a2e267b0787c2af707610a560486"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Man with a Clipboard/mobile.glb",
+      "sha256": "4e515d53c9309ea7b5223b684d5d3528f15a7087e12857421f55f708242bff91"
+    }
+  },
+  "Trebuchet Launcher": {
+    "Master": {
+      "path": "Finals/FreeCities/Trebuchet Launcher/model.glb",
+      "sha256": "980368c728fb9174fbe48d8a4a37f1b208cc381eb6a2e4a6d78f4253bdc83215"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Trebuchet Launcher/mobile.glb",
+      "sha256": "c07490bb1b156fd032b5ae3fad12e1ccf0b495be3d779c3bea2ac9da50d4e4fe"
+    }
+  },
+  "Field Engineer": {
+    "Master": {
+      "path": "Finals/FreeCities/Field Engineer/model.glb",
+      "sha256": "d6576c464d7ebdc8be9f2b32c219aa4cca688030039e984c6beaf73b1a459b81"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Field Engineer/mobile.glb",
+      "sha256": "17bde6173e030f8dab3cceb49fdfdc0e86ee9229c811c4fc2cefcda42e3dc5d8"
+    }
+  },
+  "Medieval Surgeon": {
+    "Master": {
+      "path": "Finals/FreeCities/Medieval Surgeon/model.glb",
+      "sha256": "e3cb6873908928c3f48e844f4ad65af508ae0b476232a31eba1f526ebbc788e6"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Medieval Surgeon/mobile.glb",
+      "sha256": "44d5444bd58d8f1290f79d2d59ecb34cb28f34f61b203a57bafd7b86e391a68d"
+    }
+  },
+  "The Viking Raider": {
+    "Master": {
+      "path": "Finals/FreeCities/The Viking Raider/model.glb",
+      "sha256": "d0e40f2f35aad7d0972a5a9abf945ad3c8db4d629109cfdcb64e797c0df262c6"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/The Viking Raider/mobile.glb",
+      "sha256": "da8ef01d202d5f2ca457df84ba20d02f29648ca9ab85dc64ffba3148b4b701f8"
+    }
+  },
+  "Village Witness": {
+    "Master": {
+      "path": "Finals/FreeCities/Village Witness/model.glb",
+      "sha256": "8693032b55809a6a843a34a59514adc4156b953ff0e258dbe4d8f95c9f0ac4cf"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Village Witness/mobile.glb",
+      "sha256": "ef21e6b6bbac430a5cfdcba8cab1c3880c38c9f7b980145d6198540f0e05183a"
+    }
+  },
+  "Gothic Cathedral": {
+    "Master": {
+      "path": "Finals/Landmarks/Gothic Cathedral/model.glb",
+      "sha256": "ca1d68fddc8b76c0fa340a963d980aa10976116f07633c2240de5dab71a9d3cd"
+    },
+    "Mobile": {
+      "path": "Finals/Landmarks/Gothic Cathedral/mobile.glb",
+      "sha256": "60225bb6b7153e227728d7980960454c1b28121c6c43eb697cf4f45806bb0ae3"
+    }
+  },
+  "Monastery": {
+    "Master": {
+      "path": "Finals/Landmarks/Monastery/model.glb",
+      "sha256": "ecf801dbda56ed778dd77a3d0d990c5a04ecd0e9054e19e770f07aa9a7653208"
+    },
+    "Mobile": {
+      "path": "Finals/Landmarks/Monastery/mobile.glb",
+      "sha256": "919ec19c6369b79d244282d902a2f7748a770e60541585b57b1abee308737d43"
+    }
+  },
+  "Forest Shrine": {
+    "Master": {
+      "path": "Finals/Landmarks/Forest Shrine/model.glb",
+      "sha256": "38f4491a83f1c8a3b85a5a08a071c0022f0845b22b49abc7d66daa06e21a68cc"
+    },
+    "Mobile": {
+      "path": "Finals/Landmarks/Forest Shrine/mobile.glb",
+      "sha256": "e18d3b2a7713315a44b9c37ccaeac29df0cd5cb7380f506b9c111db085638d1c"
+    }
+  },
+  "Stone Circle": {
+    "Master": {
+      "path": "Finals/Landmarks/Stone Circle/model.glb",
+      "sha256": "aa31d2e401a25abe554b9679b152510b3a68b4cce1c035312c8a7b3f8f910954"
+    },
+    "Mobile": {
+      "path": "Finals/Landmarks/Stone Circle/mobile.glb",
+      "sha256": "ffdbc54fc8088268a9c407a5e2fa80296747e7f4b3dd3baab497302b9161b6cf"
+    }
+  },
+  "Windlass Trebuchet": {
+    "Master": {
+      "path": "Finals/FreeCities/Windlass Trebuchet/model.glb",
+      "sha256": "d1e126280026a89efae62b5fafaebccf5e15b27e7afa8ae2bc9f7ed4794ce742"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Windlass Trebuchet/mobile.glb",
+      "sha256": "86620ee452dffe69c4eb79b59563f03bd8b13151ca9339dea99d35b3cad409fb"
+    }
+  },
+  "Powder Mortar": {
+    "Master": {
+      "path": "Finals/FreeCities/Powder Mortar/model.glb",
+      "sha256": "a717df041f474f04223d440a07e1cb62d1d8649f19aff8e77305413b05edc911"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Powder Mortar/mobile.glb",
+      "sha256": "75a350045f9bbc63232c1fdf1a6821262cbf64726d2e7a90b0248e6a4bfb3c93"
+    }
+  },
+  "Armillary Sphere": {
+    "Master": {
+      "path": "Finals/FreeCities/Armillary Sphere/model.glb",
+      "sha256": "3fd024d483f3d254dfe8adab35638c6a3bb8e53e5901945d213e605870fa1f9b"
+    },
+    "Mobile": {
+      "path": "Finals/FreeCities/Armillary Sphere/mobile.glb",
+      "sha256": "793de031ddaebe5c4979dd1162d9a6b1bf73c3f15b8564e4f1b7a4a859fb564e"
+    }
+  }
+}

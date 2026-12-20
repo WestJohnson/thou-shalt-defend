@@ -1,0 +1,22 @@
+{
+  "name": "Medieval Monk",
+  "faction": "Order",
+  "upgrade_title": "Infirmarian Prior",
+  "description": "The healer earns a gilt halo, an ivory stole and a glowing censer, with his flasks caged in gold.",
+  "parts_added": [
+    "Prior's halo",
+    "Infirmary banner",
+    "Infirmarian stole",
+    "Healing reliquary censer on belt",
+    "Gilded flask cages"
+  ],
+  "triangles": {
+    "orig_mobile": 6407,
+    "rank2_mobile": 7838,
+    "rank2": 16332
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

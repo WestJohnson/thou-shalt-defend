@@ -1,0 +1,18 @@
+{
+  "name": "Powder Mortar",
+  "faction": "Free Cities",
+  "upgrade_title": "Great Bombard",
+  "description": "The mortar becomes a great bronze bombard with a flared crown muzzle, a powder gauge and twin guild pennants.",
+  "parts_added": [
+    "Upgrade parts on Root",
+    "Upgrade parts on Trunnion"
+  ],
+  "triangles": {
+    "orig_mobile": 4044,
+    "rank2_mobile": 6436,
+    "rank2": 20754
+  },
+  "clips": [
+    "Traverse"
+  ]
+}

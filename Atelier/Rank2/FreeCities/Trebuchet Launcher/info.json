@@ -1,0 +1,19 @@
+{
+  "name": "Trebuchet Launcher",
+  "faction": "Free Cities",
+  "upgrade_title": "Guild Siege Engine",
+  "description": "The trebuchet flies tall guild banners from its uprights, its arm bound in brass and its counterweight caged in gilt iron.",
+  "parts_added": [
+    "Upgrade parts on Counterweight",
+    "Upgrade parts on Root",
+    "Upgrade parts on Throw"
+  ],
+  "triangles": {
+    "orig_mobile": 3780,
+    "rank2_mobile": 6184,
+    "rank2": 20402
+  },
+  "clips": [
+    "Cast"
+  ]
+}

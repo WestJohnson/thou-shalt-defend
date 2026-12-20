@@ -1,0 +1,20 @@
+{
+  "name": "All-Seeing Wheel",
+  "faction": "Order",
+  "upgrade_title": "Throne Wheel",
+  "description": "The wheel rises on a gilded throne cradle, wears a crown and cross, and opens eight more watchful eyes.",
+  "parts_added": [
+    "Crown of vigilance",
+    "Lash of eyes (8 small eyes on outer spokes)",
+    "Gilded throne cradle"
+  ],
+  "triangles": {
+    "orig_mobile": 13504,
+    "rank2_mobile": 16494,
+    "rank2": 34364
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

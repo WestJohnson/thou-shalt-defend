@@ -1,0 +1,16 @@
+{
+  "name": "Mushroom Shaman",
+  "faction": "Grove",
+  "upgrade_title": "Spore Archdruid",
+  "description": "The shaman whose cap now sprouts a colony of toadstools, with glowing spore lanterns, fungus pauldrons and a toadstool staff.",
+  "parts_added": [],
+  "triangles": {
+    "orig_mobile": 11180,
+    "rank2_mobile": 13012,
+    "rank2": 31720
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

@@ -1,0 +1,250 @@
+/* The sacristan's rack. Load after stage.css. The miniatures are live WebGL:
+   press the price key and light its niche, never translate the button or pin. */
+#screen .rail {
+  --rack: clamp(3.45px, calc(1.25px + .55cqh), 5.75px);
+  --key: clamp(44px, calc(10 * var(--rack)), 54px);
+  --bank: max(60px, calc(17 * var(--rack)));
+  --gap: clamp(3px, .48cqw, 5px);
+  --price: max(15px, calc(4 * var(--rack)));
+  --edge: #271624;
+  --brass: linear-gradient(155deg, #fff4ae 3%, #edac4e 25%, #924621 51%, #ffcd6a 78%, #9b542b);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='45' viewBox='0 0 126 45' fill='none'%3E%3Cpath stroke='%23321219' stroke-opacity='.43' d='M0 6Q22 8 39 5T79 5T126 6M0 14C20 14 38 7 66 12S106 15 126 14M0 19Q23 12 34 16T73 19T126 19M0 25Q35 22 47 26T83 24T126 25M0 30C30 30 36 34 53 33S90 26 126 30M0 40Q45 35 63 39T126 40'/%3E%3Cpath stroke='%23ffce78' stroke-opacity='.35' d='M6 9Q29 9 41 6M61 12Q91 19 117 16M9 25Q37 24 44 27M100 23L117 25M19 32Q45 37 60 33M65 39Q93 43 122 41'/%3E%3C/svg%3E");
+  --wood: var(--grain), linear-gradient(#db9045, #994627 36%, #72301f 70%, #a35226 93%, #6f3025);
+  --key-shadow: inset 0 1px #fff3ad9e, inset 0 -2px #4e1f1c88, 0 2px #3c1820, 0 4px 5px #160c2199;
+  --face: ui-rounded, 'Avenir Next', system-ui, sans-serif;
+  top: calc(1.3 * var(--rack));
+  height: max(48px, calc(15.35 * var(--rack)));
+  gap: var(--gap);
+  font-variant-numeric: tabular-nums;
+}
+#screen .rail button { touch-action: manipulation; }
+#screen .rail #tray .card { touch-action: none; }
+#screen .rail button:focus-visible { outline: 3px solid #8cfff0; outline-offset: 0; z-index: 2; }
+#screen .rail #tray {
+  position: relative;
+  width: calc(var(--count) * 16.2 * var(--rack));
+  min-width: calc(var(--count) * (44px + var(--gap)) - var(--gap));
+  gap: var(--gap);
+}
+/* One routed plank stops at the power key. Leave the skyline visible. */
+#screen .rail #tray::before {
+  content: ''; position: absolute; pointer-events: none; z-index: -1;
+  inset: -4px calc(-2 * (var(--key) + var(--gap)) - 3px) -4px calc(-1 * (var(--bank) + var(--gap)) - 4px);
+  border: 2px solid var(--edge); border-radius: 12px 13px 14px 12px;
+  background: var(--wood);
+  box-shadow: inset 0 2px #fcd080, inset 0 -2px #51202a, inset 0 -3px #cf7436, 0 2px #461f21, 0 5px 6px #160c2066;
+}
+#screen .rail .purse {
+  flex: 0 0 var(--bank); grid-template-rows: 1.3fr 1fr;
+  height: 100%; min-width: 0; padding: calc(.45 * var(--rack)) 0 calc(.7 * var(--rack));
+  border: 2px solid transparent; border-radius: 9px;
+  background: radial-gradient(ellipse at 48% 95%, #6a2931, #361c29 74%) padding-box, var(--brass) border-box;
+  box-shadow: inset 0 2px 4px #1a0e1c, 0 0 0 1px #3e1720, 0 2px 1px #301322;
+}
+#screen .rail #coins {
+  color: #ffdf7b; font: 900 max(16px, calc(4.65 * var(--rack)))/1 var(--serif); font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px #b3541f, 0 2px #20101d; letter-spacing: -.04em;
+}
+#screen .rail #hearts {
+  font: bold max(14px, calc(4.35 * var(--rack)))/1 Georgia, serif; letter-spacing: .07em;
+  color: #ff7768; text-shadow: 0 -1px #ffc7a1, 0 1px #af1f29, 0 2px #2a111d;
+}
+/* Faceted brass inlay matches the wallet to each cost. */
+#screen .purse { position: relative; }
+#screen .purse:has(.orders:not([hidden])) { padding: 0 0 calc(3.5 * var(--rack)); }
+#screen .purse .orders {
+  position: absolute; inset: -2px; width: calc(100% + 4px); height: calc(100% + 4px);
+  align-items: end; padding: 0 0 calc(.58 * var(--rack)); color: #ffe3ae; font: 800 max(11px,calc(2.9 * var(--rack)))/1 var(--face);
+  background: linear-gradient(transparent 71%, #24182a 71%); border: 0; border-radius: 9px;
+  box-shadow: inset 0 0 0 2px #eab667;
+}
+#screen .purse .orders.available { color: #331426; text-shadow: none; background: linear-gradient(transparent 71%, #ffdf78 71%, #f7ab31); }
+.lane-mark.ordered { border-radius: 50%; box-shadow: 0 0 0 2px #31192c, 0 0 0 5px #ffd35f; }
+#modal .panel:has(.laneChoices) { gap: 1.8cqh; padding-block: 4.2cqh; }
+#modal .laneChoices, #modal .commands { display: grid; width: 100%; gap: 1.6cqh; grid-template-columns: repeat(5, 1fr); }
+#modal .commands { grid-template-columns: 1fr 1fr; }
+#modal :is(.laneChoices,.commands) button { flex-direction: column; gap: .25cqh; padding: 0; min-height: max(48px,13cqh); }
+#modal :is(.laneChoices,.commands) strong { font: 900 max(16px,4.8cqh)/1 var(--serif); }
+#modal :is(.laneChoices,.commands) span { font: 700 max(11px,2.95cqh)/1.2 ui-rounded,system-ui,sans-serif; }
+#modal .laneChoices button[aria-pressed=true] { color: #371823; text-shadow: none; background: linear-gradient(#ffef9d,#f7ab31); }
+#modal .laneChoices [aria-pressed=true] strong::before { content: '✓'; position: absolute; left: 1.5cqh; }
+#modal :is(.laneChoices,.commands) button:hover { border-color: #a94d24; }
+#modal :is(.laneChoices,.commands) button:focus-visible { outline-color: #12505c; }
+#screen .rail #coins::before, #screen .rail .card b::before {
+  content: ''; display: inline-block; width: .58em; height: .72em; margin-right: .22em; vertical-align: -.025em;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  background: conic-gradient(from -39deg, #fff6ab 0 22%, #ffb831 22% 50%, #d06619 50% 72%, #ffda54 72%);
+}
+#screen .rail .card {
+  --niche: radial-gradient(ellipse 74% 75% at 52% 73%, #fffbda 5%, #f2d39a 60%, #bb7435 90%, #7d3923);
+  --rim: linear-gradient(120deg, #d79149, #ffe09a 25%, #a05c2b 80%, #eba554);
+  --plate: linear-gradient(#473044, #221827);
+  --price-ink: #fff2ce;
+  position: relative; min-width: 44px; border: 2px solid transparent;
+  border-radius: 40% 40% 8px 8px / 23% 23% 8px 8px;
+  background: var(--niche) padding-box, var(--rim) border-box;
+  box-shadow: inset 0 2px 3px #5423239c, 0 0 0 1px var(--edge), 0 2px 1px #2c1324;
+}
+#screen .rail .card .mini {
+  top: .5px; left: 5%; width: 90%; height: calc(100% - var(--price) - 3.25px);
+  background: radial-gradient(ellipse 43% 7% at 50% 95%, #44202275, transparent);
+}
+#screen .rail .card b {
+  height: var(--price); bottom: 0; left: -1px; right: -1px;
+  font: 820 max(12px, calc(3.35 * var(--rack)))/var(--price) var(--face); font-variant-numeric: tabular-nums;
+  color: var(--price-ink); text-shadow: 0 1px 1px #140c1c;
+  border-radius: 2px 2px 6px 6px; background: var(--plate);
+  box-shadow: 0 -1px #6d3b26, inset 0 1px #ffe8a73d;
+}
+#screen .rail .card.poor {
+  --niche: radial-gradient(ellipse at 52% 70%, #a9a4b0, #535974 70%, #302944);
+  --rim: linear-gradient(150deg, #a28c7f, #53414a);
+  --plate: repeating-linear-gradient(124deg, transparent 0 4px, #ff9a851c 4px 6px), #701b2d;
+  --price-ink: #ffd6c2;
+}
+#screen .rail .card.poor b::before {
+  background: #ff9a7c;
+  clip-path: polygon(0 20%, 100% 20%, 50% 94%);
+}
+#screen .rail .card.on {
+  --rim: linear-gradient(115deg, #fffbcc 6%, #fff067 35%, #ffad19 65%, #fff891 95%);
+  box-shadow: inset 0 0 0 1px #f78b1a, inset 0 0 7px #ffc221, 0 0 0 1px #6f2c12, 0 0 7px #ffc43b;
+}
+#screen .rail .card.on:not(.poor) {
+  --niche: radial-gradient(ellipse at 52% 56%, #fffac4, #ffca3e 65%, #f6891d);
+  --plate: linear-gradient(#fff68d, #ffb923);
+  --price-ink: #38151b;
+}
+#screen .rail .card.on:not(.poor) b { box-shadow: inset 0 1px #ffffce; text-shadow: 0 1px #fff5b0; }
+#screen .rail .card.on:not(.poor) b::before { background: conic-gradient(from -39deg, #973916 22%, #692118 22% 70%, #be5817 70%); }
+#screen .rail :is(.card, .sell).on::after {
+  content: ''; position: absolute; pointer-events: none; width: calc(5 * var(--rack)); height: calc(2.4 * var(--rack));
+  bottom: calc(-2.65 * var(--rack)); left: calc(50% - calc(2.5 * var(--rack))); z-index: 1;
+  background: linear-gradient(90deg, #ffb11c 15%, #ffeb78 50%, #ffc033 50%, #fa8e18);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+#screen .rail .card::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit;
+  opacity: 0; pointer-events: none; background: linear-gradient(120deg, transparent 34%, #fffceabf 48%, transparent 61%) 100% / 250% 100%;
+}
+#screen .rail .card:active:not(:disabled) {
+  translate: none; box-shadow: inset 0 4px 7px #41101ea6, 0 1px #fcc26f;
+}
+#screen .rail .card:active b { padding-top: 1px; box-shadow: inset 0 2px 4px #210f29b0; }
+
+/* Recessed enamel dials in turned, bevelled bezels. */
+#screen .rail :is(.icon, .speed, .tool) {
+  --enamel: radial-gradient(ellipse at 42% 12%, #525975, #28314f 55%, #141a30 95%);
+  width: var(--key); height: var(--key); border: 2px solid var(--edge); border-radius: 50%;
+  font: 900 max(15px, calc(3.9 * var(--rack)))/1 var(--face); color: #fff0c9; padding: 0;
+  background: var(--enamel);
+  box-shadow: inset 0 0 0 1px #ffe299, inset 0 0 0 2px #b87540, inset 0 4px 6px #070919bd, 0 2px #572621, 0 4px 5px #140b1a99;
+  text-shadow: 0 2px 1px #130e21;
+}
+#screen .rail :is(.icon, .speed):not(.on) {
+  border: 2px solid transparent;
+  background: var(--enamel) padding-box, var(--brass) border-box;
+  box-shadow: inset 0 0 0 1.5px #522729, inset 0 0 0 2.5px #efb667,
+              inset 0 4px 5px #151025, 0 0 0 1.5px var(--edge), 0 3px #592321, 0 5px 5px #140b1a99;
+}
+/* Square hit area around the circular, engraved key. */
+#screen .rail :is(.icon, .speed)::after { content: ''; position: absolute; inset: -2px; }
+#screen .rail button svg {
+  width: max(20px, calc(5.8 * var(--rack))); height: max(20px, calc(5.8 * var(--rack))); stroke-width: 2.8;
+  /* The bezel casts the shadow. Filtering an inline SVG expands its button's
+     accessible frame in WKWebView and moves the system activation point. */
+  pointer-events: none;
+}
+#screen .rail [data-do=pause] svg { stroke-width: 4.6; stroke-linecap: square; width: calc(5.2 * var(--rack)); }
+#screen .rail .tool {
+  height: 94%; gap: calc(.6 * var(--rack)); border-radius: 8px;
+  box-shadow: inset 0 0 0 1px #e7a453, inset 0 2px #ffe7a4, inset 0 -3px #31182180, 0 2px #3b1720;
+}
+#screen .rail .tool b { font: 850 max(11.5px, calc(3 * var(--rack)))/1 var(--face); }
+#screen .rail .sell { background: var(--grain), linear-gradient(#aa572a, #75301e 60%, #502327); }
+#screen .rail .spell { position: relative; background: linear-gradient(#282139, #11152b); gap: calc(.45 * var(--rack)); }
+#screen .rail .spell::before {
+  content: ''; position: absolute; top: calc(50% - 5.35 * var(--rack)); width: calc(7.1 * var(--rack)); height: calc(7.1 * var(--rack)); border-radius: 50%;
+  background: radial-gradient(circle closest-side, #282244 70%, #14152b 72% 79%, transparent 81%), conic-gradient(#70fff1 var(--power, 0%), #565473 0);
+  box-shadow: 0 1px #111023, 0 -1px #181525;
+}
+/* Keep the meter and lightning decorative, outside the button's AX label. */
+#screen .rail .spell .bolt {
+  width: calc(4.3 * var(--rack)); height: calc(4.3 * var(--rack)); margin: calc(.85 * var(--rack)) 0 calc(1.05 * var(--rack)); pointer-events: none;
+  background: #ffdb71; clip-path: polygon(54% 4%, 13% 63%, 42% 63%, 33% 98%, 93% 34%, 60% 34%, 66% 4%);
+}
+#screen .rail .spell b { position: relative; color: #aaf6f3; }
+#screen .rail .spell.charged {
+  background: linear-gradient(#7ff9e6, #30bbaa 58%, #176b71); box-shadow: inset 0 0 0 1px #fffabb, 0 0 8px #5afff1;
+}
+#screen .rail .spell.charged::before { background: radial-gradient(circle closest-side, #482837 72%, #ffc540 76%, #fffbc7); }
+#screen .rail .spell.charged b { color: #fff; text-shadow: 0 1px 2px #142536, 0 0 3px #142536; }
+#screen .rail :is(.icon, .sell).on, #screen .rail .launch {
+  background: linear-gradient(#fff3a4 2%, #ffd35b 47%, #ffb433 51%, #f49425 93%);
+  color: #421d1c; text-shadow: 0 1px #fff2ab; box-shadow: var(--key-shadow), inset 0 0 0 2px #ffdb5f;
+}
+
+#screen .rail .launch {
+  height: var(--key); border: 2px solid #3a1720; border-radius: 10px;
+  font: bold max(14px, 3.7 * var(--rack))/1 var(--serif); padding: 0 calc(3.6 * var(--rack));
+}
+#screen .rail .launch::before, #screen .rail .launch::after {
+  content: ''; position: absolute; width: calc(1.1 * var(--rack)); height: calc(1.1 * var(--rack)); top: calc(50% - .55 * var(--rack));
+  transform: rotate(45deg); background: #aa5019; box-shadow: 1px 1px #fff584;
+}
+#screen .rail .launch::before { left: calc(1.6 * var(--rack)); }
+#screen .rail .launch::after { right: calc(1.6 * var(--rack)); }
+#screen .rail .launch.hotStart { border-color: #662811; box-shadow: var(--key-shadow), inset 0 0 0 2px #fff2a2, 0 0 8px #ffbb25; }
+#screen .rail button:not(.card):active:not(:disabled) { translate: 0 1px; box-shadow: inset 0 3px 5px #291421ab, inset 0 0 0 1px #d58a46; }
+
+/* Start occupies the two game controls' seats in a full hand. The widths
+   therefore stay put when the launch button is removed and measure() runs. */
+#screen .rail.large .launch {
+  width: calc(2 * var(--key) + var(--gap)); padding: 0; font-size: max(13px, calc(3.45 * var(--rack)));
+}
+#screen .rail.large .launch::before, #screen .rail.large .launch::after { content: none; }
+#screen .rail.large .spell { display: inline-flex; }
+#screen .rail.large .flex { display: block; margin-right: calc(-1 * var(--gap)); }
+#screen .rail.large #tray { flex-grow: 0; }
+@container (max-width: 760px) {
+  #screen .rail.large {
+    --gap: 1px; --bank: 59px; --key: 44px;
+  }
+  #screen .rail.large #coins { font-size: 16px; }
+  #screen .rail.large #hearts { font-size: 16px; }
+}
+
+@container (min-width: 665px) and (max-width: 710px) and (max-aspect-ratio: 2/1) {
+  #screen .rail.large {
+    --gap: 1.5px;
+    left: max(6px, env(safe-area-inset-left)); right: max(6px, env(safe-area-inset-right));
+  }
+}
+
+/* Keep the two captions clear of each other and off the hit-test surface. */
+#screen .track, #screen .tip, body:is([data-screen=ready],[data-screen=play]) #notification {
+  font: 780 max(11px, 2.95cqh)/1.2 ui-rounded, 'Avenir Next', system-ui, sans-serif;
+  color: #fff2ce; background: linear-gradient(#392539, #19172a); text-shadow: 0 1px #0c0d1d;
+  border: 1px solid #d59a55; border-radius: 6px; box-shadow: 0 0 0 1px #291521, 0 2px 4px #120d1db0;
+}
+#screen .track {
+  bottom: .6cqh; padding: .5cqh 1.6cqh; gap: 1.15cqh; font-variant-numeric: tabular-nums;
+}
+#screen .track::before {
+  content: ''; width: 2.35cqh; height: 3cqh; border-left: 1.5px solid #ffda8b;
+  background: linear-gradient(#ff9f68, #da4233 32%, #b52337); clip-path: polygon(0 0, 100% 0, 71% 34%, 100% 66%, 14% 66%, 14% 100%, 0 100%);
+}
+#screen .meter { width: 8cqw; height: max(6px, 1.55cqh); background: #0e0e20; box-shadow: 0 1px #f5ce8952, inset 0 1px 2px black; }
+#screen #fill { background: linear-gradient(#fffab6, #ffc33f 50%, #eb7c1d); border-radius: inherit; }
+#screen .tip, body:is([data-screen=ready],[data-screen=play]) #notification {
+  bottom: max(1cqh, env(safe-area-inset-bottom)); left: 47%; max-width: 44%; white-space: normal; text-align: center;
+}
+body[data-screen=ready]:has(#notification.show) #screen .tip { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  #screen .rail .card.on::before { animation: abbey-glint .36s ease-out; }
+  #screen .rail :is(.card, .sell).on::after { animation: abbey-click .24s ease-out; }
+  #screen .rail .spell.charged .bolt { animation: abbey-click .27s ease-out; }
+  #screen #fill { transition: width .24s ease-out; }
+  @keyframes abbey-glint { 0% { opacity: 0; background-position: 100%; } 38% { opacity: 1; } 100% { opacity: 0; background-position: 0; } }
+  @keyframes abbey-click { from { transform: scale(.5); } 55% { transform: scale(1.16); } to { transform: scale(1); } }
+}

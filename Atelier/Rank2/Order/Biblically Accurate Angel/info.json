@@ -1,0 +1,20 @@
+{
+  "name": "Biblically Accurate Angel",
+  "faction": "Order",
+  "upgrade_title": "Ophanim Ascendant",
+  "description": "The angel ascends under a triple gyre halo with a crown of seven extra eyes and crackling storm spikes.",
+  "parts_added": [
+    "Triple gyre halo",
+    "Crown of eyes",
+    "Storm sceptre spikes"
+  ],
+  "triangles": {
+    "orig_mobile": 20439,
+    "rank2_mobile": 24488,
+    "rank2": 51020
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}

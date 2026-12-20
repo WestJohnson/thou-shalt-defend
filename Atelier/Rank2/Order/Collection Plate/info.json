@@ -1,0 +1,20 @@
+{
+  "name": "Collection Plate",
+  "faction": "Order",
+  "upgrade_title": "Overflowing Tithe",
+  "description": "The plate is heaped with a mound of gilt coins, ringed in fleurs and crowned by a jewelled chalice cross.",
+  "parts_added": [
+    "Overflowing coin mound",
+    "Gilded crown rim (16 fleurs)",
+    "Jewelled chalice spire"
+  ],
+  "triangles": {
+    "orig_mobile": 6639,
+    "rank2_mobile": 13057,
+    "rank2": 27204
+  },
+  "clips": [
+    "Attack",
+    "Idle"
+  ]
+}
