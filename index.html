@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#162332"><title>Thou Shalt Defend · The War of the Holy Well</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="game-build" content="58fd0efc28f6d103297f103c52b41f72cfaf3c64ce9c7c210d6e576727429c16">
+<meta name="game-build" content="abea9ef93a6ce597b0dfeaba12dcad2144e0a899a35a45cf6df9faea954ae571">
 <meta name="description" content="Defend the Holy Well across five lanes and three campaigns. Play in landscape. Sound: procedural synthesis.">
 <meta property="og:title" content="Thou Shalt Defend">
 <meta property="og:type" content="website">
@@ -914,6 +914,9 @@ h1 span{font-size:calc(6.2*var(--u));letter-spacing:calc(.85*var(--u));margin-bo
  /* Rail bezels already use ::before/::after for glints, hit slop and diamonds. */
  #screen .rail :is(.card,.icon,.speed,.launch) > kbd.keycap{display:grid;top:2px;right:2px;left:auto;transform:none;z-index:6}
  #screen .rail .card > kbd.keycap{top:auto;bottom:2px;right:3px}
+ /* Keep three-digit prices clear of the chip and the order hint off the balance. */
+ #screen .rail .card:has(> kbd.keycap) b{padding-right:18px}
+ #screen .rail #orders[data-key]::after{top:auto;bottom:2px;right:2px}
  #screen .rail .launch > kbd.keycap{top:-5px;right:auto;left:50%;transform:translateX(-50%)}
 }
 .keymap{width:100%;max-height:112px;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;text-align:left;font:600 12px/1.35 system-ui,sans-serif;color:#3a2418;background:#fff6d2cc;border:1px solid #c9a06a;border-radius:8px;padding:6px 8px 8px}
@@ -946,6 +949,12 @@ h1 span{font-size:calc(6.2*var(--u));letter-spacing:calc(.85*var(--u));margin-bo
  .card[data-key]:where(:not(:has(> kbd.keycap)))::before{content:attr(data-key);top:auto;bottom:1px;left:2px}
  .card .mount{z-index:1}
  .banner[data-key]:where(:not(:has(> kbd.keycap)))::after{top:8px;right:8px;height:16px;font-size:11px}
+}
+@media (hover:hover) and (pointer:fine) and ((max-height:699px) or (max-width:1199px)){
+ /* At compact sizes retain the keyboard bindings, tooltips and manual. */
+ #screen .rail .card > kbd.keycap{display:none}
+ #screen .rail .card:has(> kbd.keycap) b{padding-right:0}
+ #screen .rail :is(#orders,.tool)[data-key]::after{content:none}
 }
 @media (prefers-reduced-motion:reduce){
  .keyCursor{transition:none}
